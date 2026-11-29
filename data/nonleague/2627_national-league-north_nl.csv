@@ -7,6 +7,7 @@ national-league-north,,AFC Telford United,Hebburn Town,2,2,D
 national-league-north,,AFC Telford United,Hednesford Town,1,1,D
 national-league-north,,AFC Telford United,King's Lynn Town,0,5,A
 national-league-north,,AFC Telford United,Oxford City,1,0,H
+national-league-north,,AFC Telford United,South Shields,1,1,D
 national-league-north,,AFC Telford United,Spalding United,2,1,H
 national-league-north,,Bedford Town,Buxton,2,1,H
 national-league-north,,Bedford Town,Chorley,1,2,A
@@ -34,6 +35,7 @@ national-league-north,,Buxton,Hednesford Town,1,3,A
 national-league-north,,Buxton,Hereford,2,1,H
 national-league-north,,Buxton,Marine,4,2,H
 national-league-north,,Buxton,Merthyr Town,2,1,H
+national-league-north,,Buxton,Spennymoor Town,2,3,A
 national-league-north,,Buxton,Worksop Town,2,2,D
 national-league-north,,Chester,Bedford Town,1,0,H
 national-league-north,,Chester,Hednesford Town,0,1,A
@@ -49,10 +51,12 @@ national-league-north,,Chorley,Brackley Town,2,2,D
 national-league-north,,Chorley,Buxton,2,3,A
 national-league-north,,Chorley,Chester,1,2,A
 national-league-north,,Chorley,Darlington,5,2,H
+national-league-north,,Chorley,Harborough Town,4,1,H
 national-league-north,,Chorley,Hebburn Town,1,1,D
 national-league-north,,Chorley,Hereford,1,2,A
 national-league-north,,Chorley,Scarborough Athletic,2,1,H
 national-league-north,,Chorley,Spalding United,2,1,H
+national-league-north,,Darlington,Brackley Town,1,2,A
 national-league-north,,Darlington,Chester,0,1,A
 national-league-north,,Darlington,Hebburn Town,1,1,D
 national-league-north,,Darlington,King's Lynn Town,0,2,A
@@ -70,6 +74,7 @@ national-league-north,,Harborough Town,Marine,2,1,H
 national-league-north,,Harborough Town,Morecambe,1,0,H
 national-league-north,,Harborough Town,Southport,1,0,H
 national-league-north,,Harborough Town,Worksop Town,1,1,D
+national-league-north,,Hebburn Town,Bedford Town,1,1,D
 national-league-north,,Hebburn Town,Chester,1,1,D
 national-league-north,,Hebburn Town,Harborough Town,1,1,D
 national-league-north,,Hebburn Town,Hednesford Town,2,1,H
@@ -101,6 +106,7 @@ national-league-north,,King's Lynn Town,Buxton,1,0,H
 national-league-north,,King's Lynn Town,Chorley,2,0,H
 national-league-north,,King's Lynn Town,Harborough Town,1,1,D
 national-league-north,,King's Lynn Town,Hednesford Town,2,3,A
+national-league-north,,King's Lynn Town,Macclesfield,0,0,D
 national-league-north,,King's Lynn Town,Marine,1,4,A
 national-league-north,,King's Lynn Town,Radcliffe,1,0,H
 national-league-north,,King's Lynn Town,Scarborough Athletic,3,1,H
@@ -116,6 +122,7 @@ national-league-north,,Macclesfield,Scarborough Athletic,0,0,D
 national-league-north,,Macclesfield,South Shields,4,3,H
 national-league-north,,Marine,Chorley,0,2,A
 national-league-north,,Marine,Darlington,2,1,H
+national-league-north,,Marine,Hednesford Town,0,0,D
 national-league-north,,Marine,Macclesfield,0,1,A
 national-league-north,,Marine,Oxford City,1,1,D
 national-league-north,,Marine,Radcliffe,2,0,H
@@ -131,6 +138,7 @@ national-league-north,,Merthyr Town,King's Lynn Town,1,1,D
 national-league-north,,Merthyr Town,Macclesfield,2,1,H
 national-league-north,,Merthyr Town,Marine,1,2,A
 national-league-north,,Merthyr Town,Morecambe,1,3,A
+national-league-north,,Merthyr Town,Worksop Town,1,6,A
 national-league-north,,Morecambe,AFC Telford United,2,1,H
 national-league-north,,Morecambe,Brackley Town,3,0,H
 national-league-north,,Morecambe,Buxton,4,0,H
@@ -139,6 +147,7 @@ national-league-north,,Morecambe,Hereford,2,2,D
 national-league-north,,Morecambe,King's Lynn Town,1,0,H
 national-league-north,,Morecambe,Scarborough Athletic,2,0,H
 national-league-north,,Morecambe,South Shields,0,1,A
+national-league-north,,Morecambe,Spalding United,3,3,D
 national-league-north,,Morecambe,Spennymoor Town,1,1,D
 national-league-north,,Oxford City,Bedford Town,1,0,H
 national-league-north,,Oxford City,Buxton,2,3,A
@@ -149,7 +158,9 @@ national-league-north,,Oxford City,Merthyr Town,3,0,H
 national-league-north,,Oxford City,Morecambe,1,1,D
 national-league-north,,Oxford City,Scarborough Athletic,2,1,H
 national-league-north,,Oxford City,South Shields,1,3,A
+national-league-north,,Oxford City,Southport,0,1,A
 national-league-north,,Radcliffe,AFC Telford United,2,4,A
+national-league-north,,Radcliffe,Chester,1,3,A
 national-league-north,,Radcliffe,Chorley,0,3,A
 national-league-north,,Radcliffe,Darlington,0,1,A
 national-league-north,,Radcliffe,Hebburn Town,5,1,H
@@ -161,6 +172,7 @@ national-league-north,,Radcliffe,Spalding United,0,2,A
 national-league-north,,Scarborough Athletic,AFC Telford United,0,1,A
 national-league-north,,Scarborough Athletic,Bedford Town,1,2,A
 national-league-north,,Scarborough Athletic,Buxton,2,2,D
+national-league-north,,Scarborough Athletic,Hereford,1,4,A
 national-league-north,,Scarborough Athletic,Marine,1,3,A
 national-league-north,,Scarborough Athletic,Merthyr Town,0,0,D
 national-league-north,,Scarborough Athletic,South Shields,0,1,A
