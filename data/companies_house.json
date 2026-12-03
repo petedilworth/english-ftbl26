@@ -949,14 +949,6 @@
     },
     "officers": [
      {
-      "appointed": "2020-04-30",
-      "name": "BROOKWELL, Stephen Anthony",
-      "nationality": "British",
-      "residence": "England",
-      "resigned": null,
-      "role": "director"
-     },
-     {
       "appointed": "2026-01-14",
       "name": "COLES, Lee James",
       "nationality": "British",
@@ -986,6 +978,14 @@
       "nationality": "Scottish",
       "residence": "England",
       "resigned": null,
+      "role": "director"
+     },
+     {
+      "appointed": "2020-04-30",
+      "name": "BROOKWELL, Stephen Anthony",
+      "nationality": "British",
+      "residence": "England",
+      "resigned": "2026-11-27",
       "role": "director"
      },
      {
@@ -1620,9 +1620,9 @@
   "altrincham-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-05-31",
+     "last_made_up_to": "2026-05-31",
      "last_type": "total-exemption-full",
-     "next_due": "2027-02-28",
+     "next_due": "2028-02-29",
      "overdue": false
     },
     "chain": [],
@@ -1675,6 +1675,11 @@
     "created": "1921-08-17",
     "filings": [
      {
+      "date": "2026-11-25",
+      "made_up_to": "2026-05-31",
+      "type": "AA"
+     },
+     {
       "date": "2025-11-13",
       "made_up_to": "2025-05-31",
       "type": "AA"
@@ -1718,11 +1723,6 @@
       "date": "2017-10-18",
       "made_up_to": "2017-05-31",
       "type": "AA"
-     },
-     {
-      "date": "2016-10-13",
-      "made_up_to": "2016-05-31",
-      "type": "AA"
      }
     ],
     "insolvency": [],
@@ -1753,7 +1753,7 @@
       "appointed": "2021-05-15",
       "name": "MACKENZIE, Samantha Justine",
       "nationality": "British",
-      "residence": "United Kingdom",
+      "residence": "England",
       "resigned": null,
       "role": "director"
      },
@@ -2049,7 +2049,7 @@
       "appointed": "2022-09-01",
       "name": "LUBY, Mark Peter John",
       "nationality": "British",
-      "residence": "England",
+      "residence": "United Kingdom",
       "resigned": "2025-01-21",
       "role": "director"
      },
@@ -2756,13 +2756,23 @@
     "charges": [
      {
       "classification": "A registered charge",
+      "created": "2026-10-29",
+      "lenders": [
+       "Deutsche Bank Ag New York Branch"
+      ],
+      "particulars": "Freehold property known as emirates stadium and land adjacent to the stadium, london, N7 7AJ registered at hm land registry under title number NGL753099 and all the other plots of land listed in the instrument. For more details please refer to the instrument.",
+      "satisfied": null,
+      "status": "outstanding"
+     },
+     {
+      "classification": "A registered charge",
       "created": "2026-01-30",
       "lenders": [
        "Barclays Bank PLC as Security Agent"
       ],
       "particulars": "Real property:. Freehold land and buildings on north west and south east of ashburton grove, the south, west and east side of emily place, the west and east side of queensland place, the north side of queensland road and the south side of albany place and the site of emily place, london - title no.:",
-      "satisfied": null,
-      "status": "outstanding"
+      "satisfied": "2026-11-02",
+      "status": "fully-satisfied"
      },
      {
       "classification": "Security agreement",
@@ -4407,14 +4417,6 @@
     },
     "officers": [
      {
-      "appointed": "2025-06-15",
-      "name": "BAMBRIDGE, Liam Charles",
-      "nationality": "British",
-      "residence": "England",
-      "resigned": null,
-      "role": "director"
-     },
-     {
       "appointed": "2023-06-16",
       "name": "FULLER, Robert James",
       "nationality": "British",
@@ -4476,6 +4478,14 @@
       "nationality": "British",
       "residence": "England",
       "resigned": "2023-06-23",
+      "role": "director"
+     },
+     {
+      "appointed": "2025-06-15",
+      "name": "BAMBRIDGE, Liam Charles",
+      "nationality": "British",
+      "residence": "England",
+      "resigned": "2026-11-25",
       "role": "director"
      },
      {
@@ -4652,8 +4662,8 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-10-24",
-     "overdue": true
+     "next_due": "2027-10-24",
+     "overdue": false
     },
     "created": "2002-10-25",
     "filings": [
@@ -4737,14 +4747,6 @@
       "name": "CRYNE, Jean Elizabeth",
       "nationality": "British",
       "residence": "England",
-      "resigned": null,
-      "role": "director"
-     },
-     {
-      "appointed": "2024-04-29",
-      "name": "FLATMAN, Jonathan Paul",
-      "nationality": "British",
-      "residence": "United Kingdom",
       "resigned": null,
       "role": "director"
      },
@@ -4882,6 +4884,14 @@
       "nationality": "Swedish",
       "residence": "England",
       "resigned": "2023-12-13",
+      "role": "director"
+     },
+     {
+      "appointed": "2024-04-29",
+      "name": "FLATMAN, Jonathan Paul",
+      "nationality": "British",
+      "residence": "United Kingdom",
+      "resigned": "2026-11-13",
       "role": "director"
      },
      {
@@ -8337,9 +8347,9 @@
   "bishops-stortford-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-03-31",
+     "last_made_up_to": "2026-03-31",
      "last_type": "total-exemption-full",
-     "next_due": "2026-12-31",
+     "next_due": "2027-12-31",
      "overdue": false
     },
     "chain": [],
@@ -8381,6 +8391,11 @@
     },
     "created": "1990-04-04",
     "filings": [
+     {
+      "date": "2026-11-27",
+      "made_up_to": "2026-03-31",
+      "type": "AA"
+     },
      {
       "date": "2025-12-16",
       "made_up_to": "2025-03-31",
@@ -8424,11 +8439,6 @@
      {
       "date": "2017-12-22",
       "made_up_to": "2017-03-31",
-      "type": "AA"
-     },
-     {
-      "date": "2017-02-24",
-      "made_up_to": "2016-03-31",
       "type": "AA"
      }
     ],
@@ -13734,7 +13744,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-12-13",
+     "next_due": "2027-12-11",
      "overdue": false
     },
     "created": "1904-05-27",
@@ -15802,9 +15812,9 @@
   "burnley-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-07-31",
+     "last_made_up_to": "2026-07-31",
      "last_type": "group",
-     "next_due": "2027-04-30",
+     "next_due": "2028-04-30",
      "overdue": false
     },
     "chain": [
@@ -15879,6 +15889,11 @@
     "created": "2012-12-18",
     "filings": [
      {
+      "date": "2026-11-04",
+      "made_up_to": "2026-07-31",
+      "type": "AA"
+     },
+     {
       "date": "2026-04-29",
       "made_up_to": "2025-07-31",
       "type": "AA"
@@ -15921,11 +15936,6 @@
      {
       "date": "2019-04-03",
       "made_up_to": "2018-06-30",
-      "type": "AA"
-     },
-     {
-      "date": "2018-04-05",
-      "made_up_to": "2017-06-30",
       "type": "AA"
      }
     ],
@@ -18801,8 +18811,8 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-10-17",
-     "overdue": true
+     "next_due": "2027-10-17",
+     "overdue": false
     },
     "created": "2000-08-01",
     "filings": [
@@ -26775,7 +26785,7 @@
       "appointed": "2014-03-28",
       "name": "WHITE, Marc",
       "nationality": "British",
-      "residence": "England",
+      "residence": "United Kingdom",
       "resigned": null,
       "role": "director"
      },
@@ -26816,9 +26826,9 @@
   "dover-athletic-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-05-31",
+     "last_made_up_to": "2026-05-31",
      "last_type": "total-exemption-full",
-     "next_due": "2027-02-28",
+     "next_due": "2028-02-29",
      "overdue": false
     },
     "chain": [],
@@ -26860,6 +26870,11 @@
     },
     "created": "1983-08-19",
     "filings": [
+     {
+      "date": "2026-11-19",
+      "made_up_to": "2026-05-31",
+      "type": "AA"
+     },
      {
       "date": "2026-02-25",
       "made_up_to": "2025-05-31",
@@ -26903,11 +26918,6 @@
      {
       "date": "2018-02-22",
       "made_up_to": "2017-05-31",
-      "type": "AA"
-     },
-     {
-      "date": "2016-10-31",
-      "made_up_to": "2016-05-31",
       "type": "AA"
      }
     ],
@@ -28312,10 +28322,10 @@
   "ebbsfleet-united-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2024-05-29",
+     "last_made_up_to": "2025-05-29",
      "last_type": "total-exemption-full",
-     "next_due": "2026-08-28",
-     "overdue": true
+     "next_due": "2027-02-28",
+     "overdue": false
     },
     "chain": [],
     "charges": [
@@ -28407,6 +28417,11 @@
     "created": "1946-06-03",
     "filings": [
      {
+      "date": "2026-11-26",
+      "made_up_to": "2025-05-29",
+      "type": "AA"
+     },
+     {
       "date": "2026-05-28",
       "made_up_to": "2025-05-29",
       "type": "AA01"
@@ -28450,11 +28465,6 @@
       "date": "2020-02-25",
       "made_up_to": "2019-05-31",
       "type": "AA01"
-     },
-     {
-      "date": "2019-06-13",
-      "made_up_to": "2018-05-31",
-      "type": "AA"
      }
     ],
     "insolvency": [],
@@ -30029,14 +30039,6 @@
     },
     "officers": [
      {
-      "appointed": "2023-06-16",
-      "name": "CHONG, Colin George",
-      "nationality": "British",
-      "residence": "United Kingdom",
-      "resigned": null,
-      "role": "director"
-     },
-     {
       "appointed": "2025-03-24",
       "name": "FRIEDKIN, Thomas Dan",
       "nationality": "American",
@@ -30178,6 +30180,14 @@
       "nationality": "British",
       "residence": "United Kingdom",
       "resigned": "2004-06-01",
+      "role": "director"
+     },
+     {
+      "appointed": "2023-06-16",
+      "name": "CHONG, Colin George",
+      "nationality": "British",
+      "residence": "United Kingdom",
+      "resigned": "2026-11-11",
       "role": "director"
      },
      {
@@ -32221,7 +32231,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-11-12",
+     "next_due": "2027-11-12",
      "overdue": false
     },
     "created": "2008-11-13",
@@ -32849,7 +32859,7 @@
     "type": "ltd"
    },
    "match": "auto",
-   "why": "registered office 0 miles from the ground (score 150, lead 116)"
+   "why": "registered office 0 miles from the ground (score 150, lead 41)"
   },
   "fulham-fc": {
    "company": {
@@ -36636,7 +36646,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-11-14",
+     "next_due": "2027-11-14",
      "overdue": false
     },
     "created": "1891-09-05",
@@ -37938,6 +37948,14 @@
       "role": "director"
      },
      {
+      "appointed": "2026-11-19",
+      "name": "VALENTINE, Jason",
+      "nationality": "British",
+      "residence": "England",
+      "resigned": null,
+      "role": "director"
+     },
+     {
       "appointed": "1997-07-07",
       "name": "COSIC, Katherine Grace",
       "nationality": "British",
@@ -38526,9 +38544,9 @@
   "harborough-town-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-05-31",
+     "last_made_up_to": "2026-05-31",
      "last_type": "total-exemption-full",
-     "next_due": "2027-02-28",
+     "next_due": "2028-02-29",
      "overdue": false
     },
     "chain": [],
@@ -38539,6 +38557,11 @@
     },
     "created": "2015-05-26",
     "filings": [
+     {
+      "date": "2026-11-13",
+      "made_up_to": "2026-05-31",
+      "type": "AA"
+     },
      {
       "date": "2026-03-03",
       "made_up_to": "2025-05-31",
@@ -38582,11 +38605,6 @@
      {
       "date": "2017-10-10",
       "made_up_to": "2017-05-31",
-      "type": "AA"
-     },
-     {
-      "date": "2016-10-06",
-      "made_up_to": "2016-05-31",
       "type": "AA"
      }
     ],
@@ -39307,8 +39325,8 @@
        "Clarence 18 Limited"
       ],
       "particulars": "L/H clarence road hartlepool. T/no CE142029.",
-      "satisfied": null,
-      "status": "outstanding"
+      "satisfied": "2026-11-04",
+      "status": "fully-satisfied"
      },
      {
       "classification": "A registered charge",
@@ -39843,7 +39861,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-11-08",
+     "next_due": "2027-11-08",
      "overdue": false
     },
     "created": "1985-12-02",
@@ -40798,6 +40816,226 @@
    "match": "reviewed",
    "why": "SIC 93120 (sport club); active; named a football club; every word of the club's name"
   },
+  "hitchin-town-fc": {
+   "company": {
+    "accounts": {
+     "last_made_up_to": "2025-06-30",
+     "last_type": "micro-entity",
+     "next_due": "2027-03-31",
+     "overdue": false
+    },
+    "chain": [
+     {
+      "name": "HITCHIN TOWN FOOTBALL CLUB LIMITED",
+      "number": "03210431",
+      "psc": [
+       {
+        "ceased": null,
+        "country": null,
+        "kind": "corporate-entity",
+        "legal_form": "Private Company Limited By Shares",
+        "name": "Htfc (Top Field) Ltd",
+        "nationality": null,
+        "natures": [
+         "ownership-of-shares-75-to-100-percent",
+         "voting-rights-75-to-100-percent"
+        ],
+        "notified": "2026-04-01",
+        "number": null,
+        "residence": null
+       },
+       {
+        "ceased": null,
+        "country": null,
+        "kind": "individual",
+        "legal_form": null,
+        "name": "Mr Andrew John Melvin",
+        "nationality": "British",
+        "natures": [
+         "significant-influence-or-control"
+        ],
+        "notified": "2026-04-01",
+        "number": null,
+        "residence": "England"
+       },
+       {
+        "ceased": null,
+        "country": null,
+        "kind": "individual",
+        "legal_form": null,
+        "name": "Mr Terry Thomas Barratt",
+        "nationality": "British",
+        "natures": [
+         "significant-influence-or-control"
+        ],
+        "notified": "2016-06-01",
+        "number": null,
+        "residence": "England"
+       }
+      ],
+      "status": "active"
+     }
+    ],
+    "charges": [
+     {
+      "classification": "Legal charge of licensed premises",
+      "created": "2007-08-01",
+      "lenders": [
+       "National Westminster Bank PLC"
+      ],
+      "particulars": "The training ground norton road baldock herts by way of fixed charge, the benefit of all covenants & rights concerning the property & plant machinery, fixtures, fittings, furniture, equipment, implements & utensils. The goodwill of any business carried on at the property & the proceeds of any insura",
+      "satisfied": "2026-04-09",
+      "status": "fully-satisfied"
+     },
+     {
+      "classification": "Debenture",
+      "created": "2007-03-12",
+      "lenders": [
+       "National Westminster Bank PLC"
+      ],
+      "particulars": "Fixed and floating charges over the undertaking and all property and assets present and future including goodwill uncalled capital buildings fixtures fixed plant and machinery. See the mortgage charge document for full details.",
+      "satisfied": "2026-04-09",
+      "status": "fully-satisfied"
+     }
+    ],
+    "confirmation": {
+     "next_due": "2027-01-01",
+     "overdue": false
+    },
+    "created": "2006-12-18",
+    "filings": [
+     {
+      "date": "2026-03-30",
+      "made_up_to": "2025-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2025-03-18",
+      "made_up_to": "2024-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2024-03-21",
+      "made_up_to": "2023-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2023-03-27",
+      "made_up_to": "2022-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2022-03-28",
+      "made_up_to": "2021-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2021-06-24",
+      "made_up_to": "2020-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2020-03-23",
+      "made_up_to": "2019-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2019-03-28",
+      "made_up_to": "2018-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2018-04-25",
+      "made_up_to": "2017-06-30",
+      "type": "AA"
+     },
+     {
+      "date": "2017-03-30",
+      "made_up_to": "2016-06-30",
+      "type": "AA"
+     }
+    ],
+    "insolvency": [],
+    "name": "HITCHIN TOWN COMMUNITY FOOTBALL CLUB LTD",
+    "number": "06032225",
+    "office": {
+     "locality": "Baldock",
+     "postcode": "SG7 5AW"
+    },
+    "officers": [
+     {
+      "appointed": "2006-12-18",
+      "name": "BURKE, Mark Caden",
+      "nationality": "British",
+      "residence": null,
+      "resigned": null,
+      "role": "secretary"
+     },
+     {
+      "appointed": "2006-12-18",
+      "name": "MELVIN, Andrew John",
+      "nationality": "British",
+      "residence": "England",
+      "resigned": null,
+      "role": "director"
+     },
+     {
+      "appointed": "2006-12-18",
+      "name": "DUPORT SECRETARY LIMITED",
+      "nationality": null,
+      "residence": null,
+      "resigned": "2007-01-02",
+      "role": "corporate-nominee-secretary"
+     },
+     {
+      "appointed": "2006-12-18",
+      "name": "DUPORT DIRECTOR LIMITED",
+      "nationality": null,
+      "residence": null,
+      "resigned": "2007-01-02",
+      "role": "corporate-nominee-director"
+     }
+    ],
+    "psc": [
+     {
+      "ceased": null,
+      "country": "United Kingdom",
+      "kind": "corporate-entity",
+      "legal_form": "Private Company Limited By Shares",
+      "name": "Hitchin Town Football Club Limited",
+      "nationality": null,
+      "natures": [
+       "significant-influence-or-control",
+       "significant-influence-or-control-as-firm"
+      ],
+      "notified": "2026-11-11",
+      "number": "03210431",
+      "residence": null
+     },
+     {
+      "ceased": null,
+      "country": null,
+      "kind": "individual",
+      "legal_form": null,
+      "name": "Mr Andrew John Melvin",
+      "nationality": "British",
+      "natures": [
+       "voting-rights-25-to-50-percent"
+      ],
+      "notified": "2016-12-18",
+      "number": null,
+      "residence": "England"
+     }
+    ],
+    "sic": [
+     "93199"
+    ],
+    "status": "active",
+    "type": "private-limited-guarant-nsc"
+   },
+   "match": "auto",
+   "why": "registered office 5 miles from the ground; subsidiary of another candidate (score 154, lead 45)"
+  },
   "horsham-fc": {
    "company": {
     "accounts": {
@@ -40810,7 +41048,68 @@
      {
       "name": "HORSHAM FOOTBALL CLUB C.I.C.",
       "number": "01494925",
-      "psc": [],
+      "psc": [
+       {
+        "ceased": null,
+        "country": null,
+        "kind": "individual",
+        "legal_form": null,
+        "name": "Dr Neil Douglas Clarke",
+        "nationality": "British",
+        "natures": [
+         "ownership-of-shares-25-to-50-percent-as-trust",
+         "voting-rights-25-to-50-percent-as-trust"
+        ],
+        "notified": "2025-02-22",
+        "number": null,
+        "residence": "England"
+       },
+       {
+        "ceased": null,
+        "country": null,
+        "kind": "individual",
+        "legal_form": null,
+        "name": "Mr Edward John Newell",
+        "nationality": "British",
+        "natures": [
+         "ownership-of-shares-25-to-50-percent-as-trust",
+         "voting-rights-25-to-50-percent-as-trust"
+        ],
+        "notified": "2024-01-18",
+        "number": null,
+        "residence": "England"
+       },
+       {
+        "ceased": null,
+        "country": null,
+        "kind": "individual",
+        "legal_form": null,
+        "name": "Mr Donald Graham Burstow",
+        "nationality": "British",
+        "natures": [
+         "ownership-of-shares-25-to-50-percent-as-trust",
+         "voting-rights-25-to-50-percent-as-trust"
+        ],
+        "notified": "2024-01-18",
+        "number": null,
+        "residence": "England"
+       },
+       {
+        "ceased": null,
+        "country": null,
+        "kind": "individual",
+        "legal_form": null,
+        "name": "Mr Peter Wayne Tanner",
+        "nationality": "British",
+        "natures": [
+         "ownership-of-shares-25-to-50-percent-as-trust",
+         "voting-rights-25-to-50-percent-as-trust"
+        ],
+        "notified": "2023-10-21",
+        "number": null,
+        "residence": "England"
+       }
+      ],
       "status": "active"
      }
     ],
@@ -40918,7 +41217,7 @@
       "appointed": "2024-02-01",
       "name": "TANNER, Peter Wayne",
       "nationality": "British",
-      "residence": "United Kingdom",
+      "residence": "England",
       "resigned": "2026-07-01",
       "role": "director"
      },
@@ -41926,14 +42225,6 @@
       "role": "director"
      },
      {
-      "appointed": "2026-07-29",
-      "name": "COYNE, Martin",
-      "nationality": "British",
-      "residence": "England",
-      "resigned": null,
-      "role": "director"
-     },
-     {
       "appointed": "2013-07-10",
       "name": "DAVIES, Michael Francis",
       "nationality": "British",
@@ -42075,6 +42366,14 @@
       "nationality": "British",
       "residence": "United Kingdom",
       "resigned": "2023-08-22",
+      "role": "director"
+     },
+     {
+      "appointed": "2026-07-29",
+      "name": "COYNE, Martin",
+      "nationality": "British",
+      "residence": "England",
+      "resigned": "2026-11-22",
       "role": "director"
      },
      {
@@ -42895,7 +43194,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-12-03",
+     "next_due": "2027-12-03",
      "overdue": false
     },
     "created": "1936-06-19",
@@ -47435,14 +47734,6 @@
     },
     "officers": [
      {
-      "appointed": "2017-08-10",
-      "name": "EMMETT, Richard James",
-      "nationality": "American",
-      "residence": "United States",
-      "resigned": null,
-      "role": "director"
-     },
-     {
       "appointed": "2025-04-25",
       "name": "GANDLER, David",
       "nationality": "American",
@@ -47576,6 +47867,14 @@
       "nationality": "British",
       "residence": null,
       "resigned": "2014-07-07",
+      "role": "director"
+     },
+     {
+      "appointed": "2017-08-10",
+      "name": "EMMETT, Richard James",
+      "nationality": "American",
+      "residence": "United States",
+      "resigned": "2026-06-22",
       "role": "director"
      },
      {
@@ -49282,7 +49581,7 @@
      {
       "appointed": "2025-09-01",
       "name": "BAMBER, Jonathan Albert",
-      "nationality": "English",
+      "nationality": "British",
       "residence": "England",
       "resigned": null,
       "role": "director"
@@ -50438,7 +50737,7 @@
     "chain": [],
     "charges": [],
     "confirmation": {
-     "next_due": "2027-09-24",
+     "next_due": "2027-11-20",
      "overdue": false
     },
     "created": "2010-12-30",
@@ -50503,6 +50802,14 @@
     },
     "officers": [
      {
+      "appointed": "2026-11-06",
+      "name": "SHAHNAWAZ, Mahmud",
+      "nationality": "British",
+      "residence": "England",
+      "resigned": null,
+      "role": "director"
+     },
+     {
       "appointed": "2026-09-08",
       "name": "TROFDER, Jamil Ahmed",
       "nationality": "British",
@@ -50565,11 +50872,27 @@
       "country": null,
       "kind": "individual",
       "legal_form": null,
+      "name": "Mr Mahmud Shahnawaz",
+      "nationality": "British",
+      "natures": [
+       "ownership-of-shares-25-to-50-percent",
+       "voting-rights-25-to-50-percent",
+       "right-to-appoint-and-remove-directors"
+      ],
+      "notified": "2026-11-06",
+      "number": null,
+      "residence": "England"
+     },
+     {
+      "ceased": null,
+      "country": null,
+      "kind": "individual",
+      "legal_form": null,
       "name": "Mr Jamil Ahmed Trofder",
       "nationality": "British",
       "natures": [
-       "ownership-of-shares-75-to-100-percent",
-       "voting-rights-75-to-100-percent",
+       "ownership-of-shares-50-to-75-percent",
+       "voting-rights-50-to-75-percent",
        "right-to-appoint-and-remove-directors"
       ],
       "notified": "2026-09-08",
@@ -51493,7 +51816,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-11-15",
+     "next_due": "2027-11-15",
      "overdue": false
     },
     "created": "1894-04-16",
@@ -54867,7 +55190,7 @@
      }
     ],
     "insolvency": [],
-    "name": "MORECAMBE FOOTBALL CLUB.LIMITED",
+    "name": "MORECAMBE FOOTBALL CLUB LIMITED",
     "number": "00224792",
     "office": {
      "locality": "Morecambe",
@@ -57602,9 +57925,9 @@
   "norwich-city-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-06-30",
+     "last_made_up_to": "2026-06-30",
      "last_type": "group",
-     "next_due": "2026-12-31",
+     "next_due": "2027-12-31",
      "overdue": false
     },
     "chain": [],
@@ -57985,11 +58308,16 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-10-25",
-     "overdue": true
+     "next_due": "2027-10-25",
+     "overdue": false
     },
     "created": "1919-04-02",
     "filings": [
+     {
+      "date": "2026-12-01",
+      "made_up_to": "2026-06-30",
+      "type": "AA"
+     },
      {
       "date": "2025-12-11",
       "made_up_to": "2025-06-30",
@@ -58034,11 +58362,6 @@
       "date": "2020-07-30",
       "made_up_to": "2020-06-30",
       "type": "AA01"
-     },
-     {
-      "date": "2019-12-17",
-      "made_up_to": "2019-06-30",
-      "type": "AA"
      }
     ],
     "insolvency": [],
@@ -58395,7 +58718,7 @@
       "nationality": "American",
       "natures": [
        "ownership-of-shares-50-to-75-percent",
-       "voting-rights-50-to-75-percent"
+       "voting-rights-25-to-50-percent"
       ],
       "notified": "2022-09-27",
       "number": null,
@@ -62463,8 +62786,8 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-10-18",
-     "overdue": true
+     "next_due": "2027-10-18",
+     "overdue": false
     },
     "created": "2011-10-04",
     "filings": [
@@ -64398,7 +64721,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-11-21",
+     "next_due": "2027-11-21",
      "overdue": false
     },
     "created": "1898-12-29",
@@ -65394,9 +65717,9 @@
   "reading-fc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-06-30",
-     "last_type": "group",
-     "next_due": "2027-03-31",
+     "last_made_up_to": "2026-06-30",
+     "last_type": "full",
+     "next_due": "2028-03-31",
      "overdue": false
     },
     "chain": [
@@ -65788,6 +66111,11 @@
     "created": "1897-08-11",
     "filings": [
      {
+      "date": "2026-12-02",
+      "made_up_to": "2026-06-30",
+      "type": "AA"
+     },
+     {
       "date": "2026-03-30",
       "made_up_to": "2025-06-30",
       "type": "AA"
@@ -65831,11 +66159,6 @@
       "date": "2018-03-09",
       "made_up_to": "2017-06-30",
       "type": "AA"
-     },
-     {
-      "date": "2017-01-12",
-      "made_up_to": "2016-06-30",
-      "type": "AA"
      }
     ],
     "insolvency": [],
@@ -65853,6 +66176,14 @@
       "residence": null,
       "resigned": null,
       "role": "secretary"
+     },
+     {
+      "appointed": "2025-09-10",
+      "name": "CATANIA, Richard Knight",
+      "nationality": "American",
+      "residence": "United States",
+      "resigned": null,
+      "role": "director"
      },
      {
       "appointed": "2025-05-14",
@@ -66410,8 +66741,8 @@
     "name": "REDDITCH UNITED FOOTBALL CLUB LIMITED",
     "number": "01082116",
     "office": {
-     "locality": "Alcester",
-     "postcode": "B49 6PU"
+     "locality": "Redditch",
+     "postcode": "B98 7ST"
     },
     "officers": [
      {
@@ -70270,30 +70601,7 @@
      "next_due": "2027-03-31",
      "overdue": false
     },
-    "chain": [
-     {
-      "name": "BLUE AND WHITE UK HOLDINGS",
-      "number": "12633859",
-      "psc": [
-       {
-        "ceased": null,
-        "country": null,
-        "kind": "individual",
-        "legal_form": null,
-        "name": "Duncan William George Montgomery",
-        "nationality": "British",
-        "natures": [
-         "ownership-of-shares-75-to-100-percent",
-         "voting-rights-75-to-100-percent"
-        ],
-        "notified": "2020-05-30",
-        "number": null,
-        "residence": "United Kingdom"
-       }
-      ],
-      "status": "active"
-     }
-    ],
+    "chain": [],
     "charges": [
      {
       "classification": "Second legal charge",
@@ -70357,8 +70665,8 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-10-17",
-     "overdue": true
+     "next_due": "2027-12-09",
+     "overdue": false
     },
     "created": "1936-06-24",
     "filings": [
@@ -70422,32 +70730,32 @@
     },
     "officers": [
      {
-      "appointed": "2023-04-28",
-      "name": "PARRY, Michael David",
-      "nationality": null,
-      "residence": null,
-      "resigned": null,
-      "role": "secretary"
-     },
-     {
-      "appointed": "2024-09-05",
-      "name": "DOOLEY, Liam Frederick",
-      "nationality": "British",
-      "residence": "England",
+      "appointed": "2026-11-09",
+      "name": "DAVIDSON, Scott",
+      "nationality": "American",
+      "residence": "United States",
       "resigned": null,
       "role": "director"
      },
      {
-      "appointed": "2023-02-23",
-      "name": "MONTGOMERY, Duncan William George",
+      "appointed": "2024-09-05",
+      "name": "DOOLEY, Liam Frederick",
       "nationality": "British",
       "residence": "United Kingdom",
       "resigned": null,
       "role": "director"
      },
      {
-      "appointed": "1993-03-25",
-      "name": "WYCHERLEY, Roland Edward",
+      "appointed": "2026-11-09",
+      "name": "GRAHAM, Craig",
+      "nationality": "British",
+      "residence": "Scotland",
+      "resigned": null,
+      "role": "director"
+     },
+     {
+      "appointed": "2023-02-23",
+      "name": "MONTGOMERY, Duncan William George",
       "nationality": "British",
       "residence": "United Kingdom",
       "resigned": null,
@@ -70467,6 +70775,14 @@
       "nationality": "British",
       "residence": null,
       "resigned": "2007-07-11",
+      "role": "secretary"
+     },
+     {
+      "appointed": "2023-04-28",
+      "name": "PARRY, Michael David",
+      "nationality": null,
+      "residence": null,
+      "resigned": "2026-11-09",
       "role": "secretary"
      },
      {
@@ -70628,11 +70944,47 @@
       "residence": null,
       "resigned": "2002-12-01",
       "role": "director"
+     },
+     {
+      "appointed": "1993-03-25",
+      "name": "WYCHERLEY, Roland Edward",
+      "nationality": "British",
+      "residence": "United Kingdom",
+      "resigned": "2026-11-09",
+      "role": "director"
      }
     ],
     "psc": [
      {
       "ceased": null,
+      "country": "United States",
+      "kind": "corporate-entity",
+      "legal_form": "Llc",
+      "name": "Biscayne St, Llc",
+      "nationality": null,
+      "natures": [
+       "ownership-of-shares-75-to-100-percent"
+      ],
+      "notified": "2026-11-09",
+      "number": "L26000284792",
+      "residence": null
+     },
+     {
+      "ceased": null,
+      "country": null,
+      "kind": "individual",
+      "legal_form": null,
+      "name": "Mr Scott Davidson",
+      "nationality": "American",
+      "natures": [
+       "ownership-of-shares-50-to-75-percent"
+      ],
+      "notified": "2026-11-09",
+      "number": null,
+      "residence": "United States"
+     },
+     {
+      "ceased": "2026-11-09",
       "country": null,
       "kind": "individual",
       "legal_form": null,
@@ -70646,7 +70998,7 @@
       "residence": "England"
      },
      {
-      "ceased": null,
+      "ceased": "2026-11-09",
       "country": "United Kingdom",
       "kind": "corporate-entity",
       "legal_form": "Private Company",
@@ -70674,7 +71026,7 @@
       "residence": "United Kingdom"
      },
      {
-      "ceased": null,
+      "ceased": "2026-11-09",
       "country": null,
       "kind": "individual",
       "legal_form": null,
@@ -77751,14 +78103,6 @@
       "role": "director"
      },
      {
-      "appointed": "2023-10-26",
-      "name": "HAUTT, Benjamin",
-      "nationality": "American",
-      "residence": "United States",
-      "resigned": null,
-      "role": "director"
-     },
-     {
       "appointed": "2016-07-21",
       "name": "JOYCE, Michael Charles",
       "nationality": "British",
@@ -77884,6 +78228,14 @@
       "nationality": "British",
       "residence": "England",
       "resigned": "2025-01-02",
+      "role": "director"
+     },
+     {
+      "appointed": "2023-10-26",
+      "name": "HAUTT, Benjamin",
+      "nationality": "American",
+      "residence": "United States",
+      "resigned": "2026-12-01",
       "role": "director"
      },
      {
@@ -80193,7 +80545,7 @@
     "charges": [],
     "confirmation": {
      "next_due": "2026-11-04",
-     "overdue": false
+     "overdue": true
     },
     "created": "1998-05-19",
     "filings": [
@@ -87577,7 +87929,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-12-03",
+     "next_due": "2027-12-03",
      "overdue": false
     },
     "created": "1982-08-09",
@@ -89423,7 +89775,7 @@
      }
     ],
     "confirmation": {
-     "next_due": "2026-12-11",
+     "next_due": "2027-12-11",
      "overdue": false
     },
     "created": "1986-02-14",
@@ -89933,9 +90285,9 @@
   "workington-afc": {
    "company": {
     "accounts": {
-     "last_made_up_to": "2025-05-31",
+     "last_made_up_to": "2026-05-31",
      "last_type": "total-exemption-full",
-     "next_due": "2027-02-28",
+     "next_due": "2028-02-29",
      "overdue": false
     },
     "chain": [],
@@ -89946,6 +90298,11 @@
     },
     "created": "1921-08-22",
     "filings": [
+     {
+      "date": "2026-11-27",
+      "made_up_to": "2026-05-31",
+      "type": "AA"
+     },
      {
       "date": "2026-01-07",
       "made_up_to": "2025-05-31",
@@ -89990,19 +90347,14 @@
       "date": "2017-11-08",
       "made_up_to": "2017-05-31",
       "type": "AA"
-     },
-     {
-      "date": "2016-12-06",
-      "made_up_to": "2016-05-31",
-      "type": "AA"
      }
     ],
     "insolvency": [],
     "name": "WORKINGTON ASSOCIATION FOOTBALL CLUB,LIMITED",
     "number": "00176420",
     "office": {
-     "locality": "Cumbria",
-     "postcode": "CA14 2DT"
+     "locality": "Workington",
+     "postcode": "CA14 3GS"
     },
     "officers": [
      {
@@ -91478,7 +91830,7 @@
     ],
     "confirmation": {
      "next_due": "2026-11-22",
-     "overdue": false
+     "overdue": true
     },
     "created": "2004-05-19",
     "filings": [
@@ -91984,7 +92336,7 @@
       "appointed": "2010-08-31",
       "name": "LOMAS, Robert John",
       "nationality": "British",
-      "residence": "United Kingdom",
+      "residence": "England",
       "resigned": null,
       "role": "director"
      },
@@ -92074,7 +92426,7 @@
     "type": "ltd"
    },
    "match": "auto",
-   "why": "registered office 4 miles from the ground (score 190, lead 190)"
+   "why": "registered office 4 miles from the ground (score 190, lead 81)"
   },
   "yeovil-town-fc": {
    "company": {
@@ -92213,14 +92565,6 @@
     },
     "officers": [
      {
-      "appointed": "2025-06-17",
-      "name": "ROBINS, Stuart Alan",
-      "nationality": "British,Australian",
-      "residence": "England",
-      "resigned": null,
-      "role": "director"
-     },
-     {
       "appointed": "2025-05-29",
       "name": "SRINIVASAN, Prabhu",
       "nationality": "Indian",
@@ -92314,6 +92658,14 @@
       "nationality": "British",
       "residence": "Ireland",
       "resigned": "2023-05-12",
+      "role": "director"
+     },
+     {
+      "appointed": "2025-06-17",
+      "name": "ROBINS, Stuart Alan",
+      "nationality": "British,Australian",
+      "residence": "England",
+      "resigned": "2026-10-29",
       "role": "director"
      },
      {
@@ -92845,8 +93197,8 @@
    "why": "sport-adjacent SIC 93199; active; named a football club; matches the entity these accounts were read from; every word of the club's name"
   }
  },
- "fetched": "2026-11-02",
- "requests": 2520,
+ "fetched": "2026-12-03",
+ "requests": 2529,
  "unmatched": {
   "afc-wimbledon": {
    "candidates": [
@@ -93029,8 +93381,8 @@
      "score": 109
     },
     {
-     "name": "CHIPPENHAM RIFLE AND PISTOL CLUB CIC",
-     "number": "12550918",
+     "name": "CHIPPENHAM PADDLESPORT TRUSTEE LIMITED",
+     "number": "17591229",
      "score": 109
     }
    ],
@@ -93136,6 +93488,11 @@
   "emley-fc": {
    "candidates": [
     {
+     "name": "EMLEY AFC LIMITED",
+     "number": "17593621",
+     "score": 130
+    },
+    {
      "name": "EMLEY MOOR RFL COMMUNITY INTEREST COMPANY",
      "number": "12325016",
      "score": 109
@@ -93143,7 +93500,7 @@
    ],
    "name": "Emley",
    "tier": 7,
-   "why": "best was EMLEY MOOR RFL COMMUNITY INTEREST COMPANY at 109, lead 109: registered office 6 miles from the ground"
+   "why": "best was EMLEY AFC LIMITED at 130, lead 21: registered office 5 miles from the ground"
   },
   "evesham-united-fc": {
    "candidates": [],
@@ -93204,28 +93561,6 @@
    "tier": 7,
    "why": "no active candidate"
   },
-  "hitchin-town-fc": {
-   "candidates": [
-    {
-     "name": "HITCHIN TOWN COMMUNITY FOOTBALL CLUB LTD",
-     "number": "06032225",
-     "score": 124
-    },
-    {
-     "name": "HITCHIN TOWN FOOTBALL CLUB LIMITED",
-     "number": "03210431",
-     "score": 124
-    },
-    {
-     "name": "HITCHIN RFC TRADING LTD",
-     "number": "08850399",
-     "score": 109
-    }
-   ],
-   "name": "Hitchin Town",
-   "tier": 7,
-   "why": "best was HITCHIN TOWN COMMUNITY FOOTBALL CLUB LTD at 124, lead 0: registered office 5 miles from the ground"
-  },
   "hornchurch-fc": {
    "candidates": [
     {
@@ -93246,19 +93581,19 @@
      "score": 109
     },
     {
+     "name": "SEISHIN KARATE KETTERING AND WELLINGBOROUGH LTD",
+     "number": "17576050",
+     "score": 109
+    },
+    {
      "name": "KETTERING TOWN F. C. MANAGEMENT LTD.",
      "number": "02267071",
      "score": 90
-    },
-    {
-     "name": "KETTERING TOWN VE LIMITED",
-     "number": "08177932",
-     "score": 25
     }
    ],
    "name": "Kettering Town",
    "tier": 7,
-   "why": "best was KETTERING TOWN HARRIERS at 109, lead 19: registered office 3 miles from the ground"
+   "why": "best was KETTERING TOWN HARRIERS at 109, lead 0: registered office 3 miles from the ground"
   },
   "lancaster-city-fc": {
    "candidates": [
@@ -93292,7 +93627,7 @@
    ],
    "name": "Leighton Town",
    "tier": 7,
-   "why": "best was LEIGHTON BUZZARD SPORTS ASSOCIATION LIMITED at 109, lead 109: registered office 10 miles from the ground"
+   "why": "best was LEIGHTON BUZZARD SPORTS ASSOCIATION LIMITED at 109, lead 109: registered office 0 miles from the ground"
   },
   "leiston-fc": {
    "candidates": [
@@ -93509,11 +93844,6 @@
   "welling-united-fc": {
    "candidates": [
     {
-     "name": "WELLING UNITED FC LIMITED",
-     "number": "16273938",
-     "score": 114
-    },
-    {
      "name": "WELLING TOWN FOOTBALL CLUB LIMITED",
      "number": "11050606",
      "score": 109
@@ -93526,7 +93856,7 @@
    ],
    "name": "Welling United",
    "tier": 7,
-   "why": "best was WELLING UNITED FC LIMITED at 114, lead 5: registered office 0 miles from the ground"
+   "why": "best was WELLING TOWN FOOTBALL CLUB LIMITED at 109, lead 0: registered office 1 miles from the ground"
   },
   "wigan-athletic-fc": {
    "candidates": [
