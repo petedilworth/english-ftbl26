@@ -1,0 +1,114 @@
+club_id	company_number	document	filing_date	made_up_date	concept	prefix	kind	period_start	period_end	instant	dimensions	unit	value
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	AccountingStandardsApplied	ns10	text	2024-07-01	2025-06-30		AccountingStandardsDimension=Micro-entities		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	AccountsStatusAuditedOrUnaudited	ns10	text	2024-07-01	2025-06-30		AccountsStatusDimension=AuditExempt-NoAccountantsReport		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	AccountsType	ns10	text	2024-07-01	2025-06-30		AccountsTypeDimension=FullAccounts		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	AddressLine1	ns10	text	2024-07-01	2025-06-30		EntityContactTypeDimension=RegisteredOffice		The Training Ground
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	AddressLine2	ns10	text	2024-07-01	2025-06-30		EntityContactTypeDimension=RegisteredOffice		Norton Road
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	ApplicableLegislation	ns10	text	2024-07-01	2025-06-30		ApplicableLegislationDimension=SmallCompaniesRegimeForAccounts		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	AverageNumberEmployeesDuringPeriod	ns5	num	2023-07-01	2024-06-30			pure	0
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	AverageNumberEmployeesDuringPeriod	ns5	num	2024-07-01	2025-06-30			pure	0
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	BalanceSheetDate	ns10	text		2025-06-30	1			30.6.25
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	CompanyHasPublishedCommitmentToUKEffectiveStewardshipCodeTruefalse	ns20	text	2024-07-01	2025-06-30				false
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	CountryFormationOrIncorporation	ns10	text	2024-07-01	2025-06-30		CountriesRegionsDimension=EnglandWales		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	CountyRegion	ns10	text	2024-07-01	2025-06-30		EntityContactTypeDimension=RegisteredOffice		Hertfordshire
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	Creditors	ns5	num		2024-06-30	1	FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments	GBP	54242
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	Creditors	ns5	num		2024-06-30	1	FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments	GBP	619295
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	Creditors	ns5	num		2025-06-30	1	FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments	GBP	54476
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	Creditors	ns5	num		2025-06-30	1	FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments	GBP	370297
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	CurrentAssets	ns5	num		2024-06-30	1		GBP	235000
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	CurrentAssets	ns5	num		2025-06-30	1		GBP	0
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	DateAuthorisationFinancialStatementsForIssue	ns5	text		2025-06-30	1			17 March 2026
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	DefinedBenefitPlanMulti-employerPlanTruefalse	ns5	text	2024-07-01	2025-06-30				false
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	DescriptionBodyAuthorisingFinancialStatements	ns5	text	2024-07-01	2025-06-30				director
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	DescriptionFinancialCommitmentsOtherThanCapitalCommitments	ns5	text	2024-07-01	2025-06-30				The company is committed to pay £15,500 p.a. in respect of an operating lease that expires after more than 5 years.
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	DirectorSigningFinancialStatements	ns5	text	2024-07-01	2025-06-30		EntityOfficersDimension=Director1		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	EndDateForPeriodCoveredByReport	ns10	text		2025-06-30	1			30.6.25
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	EntityCurrentLegalOrRegisteredName	ns10	text	2024-07-01	2025-06-30				HITCHIN TOWN COMMUNITY FOOTBALL CLUB LIMITED
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	EntityDormantTruefalse	ns10	text	2024-07-01	2025-06-30				false
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	EntityTradingStatus	ns10	text	2024-07-01	2025-06-30				
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	Equity	ns5	num		2024-06-30	1		GBP	-375972
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	Equity	ns5	num		2025-06-30	1		GBP	-383684
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	FinancialStatementsArePreparedOnGoing-concernBasisTruefalse	ns5	text	2024-07-01	2025-06-30				true
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	FixedAssets	ns5	num		2024-06-30	1		GBP	62565
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	FixedAssets	ns5	num		2025-06-30	1		GBP	41089
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	InvestmentEntityRequiredToApplyExceptionFromConsolidationTruefalse	ns5	text	2024-07-01	2025-06-30				false
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	LegalFormEntity	ns10	text	2024-07-01	2025-06-30		LegalFormEntityDimension=PrivateLimitedCompanyLtd		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	LegalFormEntity	ns10	text	2024-07-01	2025-06-30		LegalFormEntityDimension=PrivateLimitedCompanyLtd		private company, limited by shares
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	NameEntityOfficer	ns10	text	2024-07-01	2025-06-30		EntityOfficersDimension=Director1		A J Melvin
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	NameProductionSoftware	ns10	text	2024-07-01	2025-06-30				IRIS Accounts Production
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	NetAssetsLiabilities	ns5	num		2024-06-30	1		GBP	-375972
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	NetAssetsLiabilities	ns5	num		2025-06-30	1		GBP	-383684
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	NetCurrentAssetsLiabilities	ns5	num		2024-06-30	1		GBP	180758
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	NetCurrentAssetsLiabilities	ns5	num		2025-06-30	1		GBP	-54476
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	PostalCodeZip	ns10	text	2024-07-01	2025-06-30		EntityContactTypeDimension=RegisteredOffice		SG7 5AW
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	PrincipalCurrencyUsedInBusinessReport	ns10	text	2024-07-01	2025-06-30		CurrenciesDimension=PoundSterling		
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	PrincipalLocation-CityOrTown	ns10	text	2024-07-01	2025-06-30		EntityContactTypeDimension=RegisteredOffice		Baldock
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	ReportPeriod	ns10	text	2024-07-01	2025-06-30				
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	ReportTitle	ns10	text	2024-07-01	2025-06-30				UNAUDITED FINANCIAL STATEMENTS FOR THE YEAR ENDED 30 JUNE 2025
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	ScopeAccounts	ns10	text	2024-07-01	2025-06-30				
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	StartDateForPeriodCoveredByReport	ns10	text		2025-06-30	1			1.7.24
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	StatementThatAccountsHaveBeenPreparedInAccordanceWithProvisionsSmallCompaniesRegime	ns20	text	2024-07-01	2025-06-30				The financial statements have been prepared in accordance with the micro-entity provisions and delivered in accordance with the provisions applicable to companies subject to the small companies regime.
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	StatementThatCompanyEntitledToExemptionFromAuditUnderSection477CompaniesAct2006RelatingToSmallCompanies	ns20	text	2024-07-01	2025-06-30				The company is entitled to exemption from audit under Section 477 of the Companies Act 2006 for the year ended 30 June 2025.
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	StatementThatDirectorsAcknowledgeTheirResponsibilitiesUnderCompaniesAct	ns20	text	2024-07-01	2025-06-30				The director acknowledges his responsibilities for:(a)ensuring that the company keeps accounting records which comply with Sections 386 and 387 of the Companies Act 2006 and (b)preparing financial statements which give a true and fair view of the state of affairs of the company as at the end of each financial year and of its profit or loss for each financial year in accordance with the requiremen…
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	StatementThatMembersHaveNotRequiredCompanyToObtainAnAudit	ns20	text	2024-07-01	2025-06-30				The members have not required the company to obtain an audit of its financial statements for the year ended 30 June 2025 in accordance with Section 476 of the Companies Act 2006.
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	TotalAssetsLessCurrentLiabilities	ns5	num		2024-06-30	1		GBP	243323
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	TotalAssetsLessCurrentLiabilities	ns5	num		2025-06-30	1		GBP	-13387
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	UKCompaniesHouseRegisteredNumber	ns10	text	2024-07-01	2025-06-30				06032225
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	VersionProductionSoftware	ns10	text	2024-07-01	2025-06-30				v25.4.12.37
+hitchin-town-fc	06032225	CJdiePClYuGDkggnXMMb9D0AdIzt_TdYDGWXz6uXqhI	2026-03-30	2025-06-30	_GoingConcernMaterialUncertainty	derived	text						none found
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	AccountingStandardsApplied	ns10	text	2023-07-01	2024-06-30		AccountingStandardsDimension=Micro-entities		
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	AccountsStatusAuditedOrUnaudited	ns10	text	2023-07-01	2024-06-30		AccountsStatusDimension=AuditExempt-NoAccountantsReport		
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	AccountsType	ns10	text	2023-07-01	2024-06-30		AccountsTypeDimension=FullAccounts		
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	AddressLine1	ns10	text	2023-07-01	2024-06-30		EntityContactTypeDimension=RegisteredOffice		The Training Ground
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	AddressLine2	ns10	text	2023-07-01	2024-06-30		EntityContactTypeDimension=RegisteredOffice		Norton Road
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	AverageNumberEmployeesDuringPeriod	ns5	num	2022-07-01	2023-06-30			pure	0
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	AverageNumberEmployeesDuringPeriod	ns5	num	2023-07-01	2024-06-30			pure	0
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	BalanceSheetDate	ns10	text		2024-06-30	1			30.6.24
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	CompanyHasPublishedCommitmentToUKEffectiveStewardshipCodeTruefalse	ns20	text	2023-07-01	2024-06-30				false
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	CountryFormationOrIncorporation	ns10	text	2023-07-01	2024-06-30		CountriesRegionsDimension=EnglandWales		
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	CountyRegion	ns10	text	2023-07-01	2024-06-30		EntityContactTypeDimension=RegisteredOffice		Hertfordshire
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	Creditors	ns5	num		2023-06-30	1	FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments	GBP	54027
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	Creditors	ns5	num		2023-06-30	1	FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments	GBP	633292
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	Creditors	ns5	num		2024-06-30	1	FinancialInstrumentCurrentNon-currentDimension=CurrentFinancialInstruments	GBP	54242
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	Creditors	ns5	num		2024-06-30	1	FinancialInstrumentCurrentNon-currentDimension=Non-currentFinancialInstruments	GBP	619295
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	CurrentAssets	ns5	num		2023-06-30	1		GBP	235000
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	CurrentAssets	ns5	num		2024-06-30	1		GBP	235000
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	DateAuthorisationFinancialStatementsForIssue	ns5	text		2024-06-30	1			12 March 2025
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	DefinedBenefitPlanMulti-employerPlanTruefalse	ns5	text	2023-07-01	2024-06-30				false
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	DescriptionBodyAuthorisingFinancialStatements	ns5	text	2023-07-01	2024-06-30				director
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	DescriptionFinancialCommitmentsOtherThanCapitalCommitments	ns5	text	2023-07-01	2024-06-30				The company is committed to pay £15,500 p.a. in respect of an operating lease that expires after more than 5 years.
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	DirectorSigningFinancialStatements	ns5	text	2023-07-01	2024-06-30		EntityOfficersDimension=Director1		
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	EndDateForPeriodCoveredByReport	ns10	text		2024-06-30	1			30.6.24
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	EntityCurrentLegalOrRegisteredName	ns10	text	2023-07-01	2024-06-30				HITCHIN TOWN COMMUNITY FOOTBALL CLUB LIMITED
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	EntityDormantTruefalse	ns10	text	2023-07-01	2024-06-30				false
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	EntityTradingStatus	ns10	text	2023-07-01	2024-06-30				
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	Equity	ns5	num		2023-06-30	1		GBP	-368279
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	Equity	ns5	num		2024-06-30	1		GBP	-375972
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	FinancialStatementsArePreparedOnGoing-concernBasisTruefalse	ns5	text	2023-07-01	2024-06-30				true
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	FixedAssets	ns5	num		2023-06-30	1		GBP	84040
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	FixedAssets	ns5	num		2024-06-30	1		GBP	62565
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	InvestmentEntityRequiredToApplyExceptionFromConsolidationTruefalse	ns5	text	2023-07-01	2024-06-30				false
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	LegalFormEntity	ns10	text	2023-07-01	2024-06-30		LegalFormEntityDimension=PrivateLimitedCompanyLtd		
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	LegalFormEntity	ns10	text	2023-07-01	2024-06-30		LegalFormEntityDimension=PrivateLimitedCompanyLtd		private company, limited by shares
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	NameEntityOfficer	ns10	text	2023-07-01	2024-06-30		EntityOfficersDimension=Director1		A J Melvin
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	NameProductionSoftware	ns10	text	2023-07-01	2024-06-30				IRIS Accounts Production
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	NetAssetsLiabilities	ns5	num		2023-06-30	1		GBP	-368279
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	NetAssetsLiabilities	ns5	num		2024-06-30	1		GBP	-375972
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	NetCurrentAssetsLiabilities	ns5	num		2023-06-30	1		GBP	180973
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	NetCurrentAssetsLiabilities	ns5	num		2024-06-30	1		GBP	180758
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	PostalCodeZip	ns10	text	2023-07-01	2024-06-30		EntityContactTypeDimension=RegisteredOffice		SG7 5AW
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	PrincipalCurrencyUsedInBusinessReport	ns10	text	2023-07-01	2024-06-30		CurrenciesDimension=PoundSterling		
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	PrincipalLocation-CityOrTown	ns10	text	2023-07-01	2024-06-30		EntityContactTypeDimension=RegisteredOffice		Baldock
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	ReportPeriod	ns10	text	2023-07-01	2024-06-30				
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	ReportTitle	ns10	text	2023-07-01	2024-06-30				UNAUDITED FINANCIAL STATEMENTS FOR THE YEAR ENDED 30 JUNE 2024
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	ScopeAccounts	ns10	text	2023-07-01	2024-06-30				
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	StartDateForPeriodCoveredByReport	ns10	text		2024-06-30	1			1.7.23
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	StatementThatAccountsHaveBeenPreparedInAccordanceWithProvisionsSmallCompaniesRegime	ns20	text	2023-07-01	2024-06-30				The financial statements have been prepared in accordance with the micro-entity provisions and delivered in accordance with the provisions applicable to companies subject to the small companies regime.
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	StatementThatCompanyEntitledToExemptionFromAuditUnderSection477CompaniesAct2006RelatingToSmallCompanies	ns20	text	2023-07-01	2024-06-30				The company is entitled to exemption from audit under Section 477 of the Companies Act 2006 for the year ended 30 June 2024.
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	StatementThatDirectorsAcknowledgeTheirResponsibilitiesUnderCompaniesAct	ns20	text	2023-07-01	2024-06-30				The director acknowledges his responsibilities for:(a)ensuring that the company keeps accounting records which comply with Sections 386 and 387 of the Companies Act 2006 and (b)preparing financial statements which give a true and fair view of the state of affairs of the company as at the end of each financial year and of its profit or loss for each financial year in accordance with the requiremen…
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	StatementThatMembersHaveNotRequiredCompanyToObtainAnAudit	ns20	text	2023-07-01	2024-06-30				The members have not required the company to obtain an audit of its financial statements for the year ended 30 June 2024 in accordance with Section 476 of the Companies Act 2006.
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	TotalAssetsLessCurrentLiabilities	ns5	num		2023-06-30	1		GBP	265013
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	TotalAssetsLessCurrentLiabilities	ns5	num		2024-06-30	1		GBP	243323
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	UKCompaniesHouseRegisteredNumber	ns10	text	2023-07-01	2024-06-30				06032225
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	VersionProductionSoftware	ns10	text	2023-07-01	2024-06-30				v24.3.2.46
+hitchin-town-fc	06032225	xtP_iGv0_daX8hQ6ni0kFWuyP6GSmlj7NxBW5Fm7S5E	2025-03-18	2024-06-30	_GoingConcernMaterialUncertainty	derived	text						none found

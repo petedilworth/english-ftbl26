@@ -817,49 +817,50 @@ newcastle-united-fc	newcastle-united-fc__2	wY85DW8nRJcDAED7nM2RosNsRq9KIalVXGGR3
 newcastle-united-fc	newcastle-united-fc__2	wY85DW8nRJcDAED7nM2RosNsRq9KIalVXGGR32pB2xY	2024-06-30	group	staff_costs	218738000		I1,I2,I3,I4,employees:sum of 2,staff_costs:sum of 3	1000	
 newcastle-united-fc	newcastle-united-fc__2	wY85DW8nRJcDAED7nM2RosNsRq9KIalVXGGR32pB2xY	2024-06-30	group	tangible_assets	87984000		I1,I2,I3,I4,employees:sum of 2,staff_costs:sum of 3	1000	
 newcastle-united-fc	newcastle-united-fc__2	wY85DW8nRJcDAED7nM2RosNsRq9KIalVXGGR32pB2xY	2024-06-30	group	total_assets_less_current_liabilities	412269000		I1,I2,I3,I4,employees:sum of 2,staff_costs:sum of 3	1000	
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	document	_disclosure	full				
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	document	_pnl_withheld					
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	document	_going_concern					
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	creditors_after_year	28348000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	creditors_within_year	89496000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	current_assets	49273000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	fixed_assets	75381000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	intangible_assets	32592000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	net_assets	4692000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	net_current_assets	-40223000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	staff_costs	42487000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	tangible_assets	42789000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	total_assets_less_current_liabilities	35158000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	creditors_after_year	28348000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	creditors_within_year	89429000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	current_assets	49350000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	fixed_assets	75381000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	intangible_assets	32592000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	net_assets	4836000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	net_current_assets	-40079000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	tangible_assets	42789000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__1	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	total_assets_less_current_liabilities	35302000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	document	_disclosure	small_company				
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	document	_pnl_withheld					
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	document	_going_concern					
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	creditors_after_year	21938000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	creditors_within_year	112147000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	current_assets	40439000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	fixed_assets	64638000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	intangible_assets	21213000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	net_assets	-31214000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	net_current_assets	-71708000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	tangible_assets	43425000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	group	total_assets_less_current_liabilities	-7070000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	creditors_after_year	21938000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	creditors_within_year	112077000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	current_assets	40602000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	fixed_assets	64638000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	intangible_assets	21213000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	net_assets	-30981000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	net_current_assets	-71475000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	tangible_assets	43425000		I1,I2,I3,I4	1000	yes
-norwich-city-fc	norwich-city-fc__2	tgerBfeIGzW9gkmfa5Eqox43VLCbAvXnqYyTOFQXpZ4	2024-06-30	company	total_assets_less_current_liabilities	-6837000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	document	_disclosure	small_company				
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	document	_pnl_withheld					
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	document	_going_concern					
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	creditors_after_year	29438000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	creditors_within_year	115002000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	current_assets	30780000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	fixed_assets	98011000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	intangible_assets	53931000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	net_assets	-17679000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	net_current_assets	-84222000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	staff_costs	50464000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	tangible_assets	44080000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	group	total_assets_less_current_liabilities	13789000		I1,I2,I3,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	creditors_after_year	29438000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	creditors_within_year	114965000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	current_assets	30896000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	fixed_assets	98011000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	intangible_assets	53931000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	net_assets	-17526000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	net_current_assets	-84069000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	tangible_assets	44080000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__1	Q8sW5FulFv0PHM9muP2nqMcY-ihj2tEUBE_vYYquNdk	2026-06-30	company	total_assets_less_current_liabilities	13942000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	document	_disclosure	full				
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	document	_pnl_withheld					
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	document	_going_concern					
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	creditors_after_year	28348000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	creditors_within_year	89496000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	current_assets	49273000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	fixed_assets	75381000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	intangible_assets	32592000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	net_assets	4692000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	net_current_assets	-40223000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	staff_costs	42487000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	tangible_assets	42789000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	group	total_assets_less_current_liabilities	35158000		I1,I2,I3,I4,staff_costs:sum of 2	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	creditors_after_year	28348000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	creditors_within_year	89429000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	current_assets	49350000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	fixed_assets	75381000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	intangible_assets	32592000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	net_assets	4836000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	net_current_assets	-40079000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	tangible_assets	42789000		I1,I2,I3,I4	1000	yes
+norwich-city-fc	norwich-city-fc__2	-K3ckj71LXWnKI6hY6FPc4zqsuBkbjA1AdS9SvEaMfE	2025-06-30	company	total_assets_less_current_liabilities	35302000		I1,I2,I3,I4	1000	yes
 oldham-athletic-fc	oldham-athletic-fc__1	Fs6HOHnp5US0iJzrxlpCMaOafRckv6Iry09cmQhcFwA	2025-06-30	document	_disclosure	small_company				
 oldham-athletic-fc	oldham-athletic-fc__1	Fs6HOHnp5US0iJzrxlpCMaOafRckv6Iry09cmQhcFwA	2025-06-30	document	_pnl_withheld					
 oldham-athletic-fc	oldham-athletic-fc__1	Fs6HOHnp5US0iJzrxlpCMaOafRckv6Iry09cmQhcFwA	2025-06-30	document	_going_concern					

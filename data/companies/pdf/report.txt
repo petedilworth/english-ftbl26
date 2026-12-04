@@ -63,8 +63,8 @@ INFO     middlesbrough-fc__2.pdf            ocr         35 pages, 60850 chars
 INFO     millwall-fc__2.pdf                 ocr         40 pages, 110629 chars
 INFO     newcastle-united-fc__1.pdf         ocr         47 pages, 114660 chars
 INFO     newcastle-united-fc__2.pdf         ocr         48 pages, 113620 chars
-INFO     norwich-city-fc__1.pdf             ocr         52 pages, 135093 chars
-INFO     norwich-city-fc__2.pdf             ocr         57 pages, 148817 chars
+INFO     norwich-city-fc__1.pdf             ocr         48 pages, 128213 chars
+INFO     norwich-city-fc__2.pdf             ocr         52 pages, 134925 chars
 INFO     oldham-athletic-fc__1.pdf          ocr         11 pages, 17117 chars
 INFO     oldham-athletic-fc__2.pdf          ocr         11 pages, 18316 chars
 INFO     oxford-united-fc__2.pdf            ocr         33 pages, 63897 chars

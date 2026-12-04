@@ -1,13 +1,13 @@
-Club accounts read 2026-11-03
-Documents: 280 iXBRL, 101 PDF only
-INFO     filings index: 3118 accounts filings -> filings.tsv
-INFO     facts: 40857 from 280 documents read now, 0 kept from earlier runs -> facts/
+Club accounts read 2026-12-04
+Documents: 282 iXBRL, 101 PDF only
+INFO     filings index: 3139 accounts filings -> filings.tsv
+INFO     facts: 41009 from 282 documents read now, 1303 kept from earlier runs -> facts/
 WARNING  101 filings are PDF only and carry no tagged figures
-INFO     rows: 353 club-seasons read from 280 documents
+INFO     rows: 363 club-seasons read from 290 documents
 INFO        full                   6
-INFO        small_company          207
-INFO        machine rows added     1
-INFO        machine rows rebuilt   212
+INFO        small_company          217
+INFO        machine rows added     10
+INFO        machine rows rebuilt   213
 INFO        hand rows topped up    107
 INFO        field                                   machine    hand+
 INFO        turnover                                      3        0
@@ -16,36 +16,36 @@ INFO        operating_profit                              3        0
 INFO        profit_before_tax                             3        0
 INFO        profit_after_tax                              3        0
 INFO        interest_paid                                 3        0
-INFO        employees                                   201        1
-INFO        fixed_assets                                104        1
-INFO        intangible_assets                            31        1
-INFO        tangible_assets                             154        1
-INFO        current_assets                              193        1
-INFO        cash                                        167        1
-INFO        creditors_within_year                       177        1
-INFO        net_current_assets                          197        1
-INFO        total_assets_less_current_liabilities       185        1
-INFO        creditors_after_year                        126        0
-INFO        net_assets                                  210        1
-INFO        share_capital                               142        1
-INFO        directors_pay                                 1        0
-INFO        amortisation                                  9        0
-INFO        debtors                                     164        1
-INFO        bank_loans                                   62        1
+INFO        employees                                   211        0
+INFO        fixed_assets                                111        0
+INFO        intangible_assets                            34        0
+INFO        tangible_assets                             161        0
+INFO        current_assets                              202        0
+INFO        cash                                        175        0
+INFO        creditors_within_year                       183        0
+INFO        net_current_assets                          206        0
+INFO        total_assets_less_current_liabilities       193        0
+INFO        creditors_after_year                        133        0
+INFO        net_assets                                  220        0
+INFO        share_capital                               149        0
+INFO        directors_pay                                 2        0
+INFO        amortisation                                 11        0
+INFO        debtors                                     172        0
+INFO        bank_loans                                   63        0
 INFO        owed_to_group                                25        0
-INFO        other_creditors                             114        1
-INFO        depreciation                                118        1
-INFO        tax_owed                                    117        1
+INFO        other_creditors                             119        0
+INFO        depreciation                                124        0
+INFO        tax_owed                                    121        0
 INFO        deferred_income                               8        0
-INFO        accruals_and_deferred_income                 38        0
-INFO        fixed_asset_additions                       108        1
-INFO        fixed_asset_cost                            118        1
-INFO        fixed_asset_depreciation                    123        1
-INFO        intangible_additions                          7        0
-INFO        accounts_type                               205        1
-INFO        audited                                     205        1
-INFO        going_concern                                 4        0
-INFO        pnl_withheld                                 82        0
+INFO        accruals_and_deferred_income                 39        0
+INFO        fixed_asset_additions                       112        0
+INFO        fixed_asset_cost                            124        0
+INFO        fixed_asset_depreciation                    129        0
+INFO        intangible_additions                          8        0
+INFO        accounts_type                               215        0
+INFO        audited                                     215        0
+INFO        going_concern                                 5        0
+INFO        pnl_withheld                                 85        0
 INFO     balance sheet check: 4 rows had a missing minus sign corrected, 9 do not add up and are flagged
 INFO     29 hand rows left alone - the filing is a different entity:
 INFO         brighton-and-hove-albion-fc 2024: row names Brighton & Hove Albion Holdings Limited, filing is Brighton And Hove Albion Football Club,Limited(The)
@@ -71,39 +71,41 @@ INFO         southampton-fc 2025: row names ?, filing is Southampton Football Cl
 WARNING  1 documents gave no row:
 WARNING      avro-fc                      tagged, but nothing recognised in it - saw AccountingStandardsApplied, AccountsStatusAuditedOrUnaudited, AccountsType, BalanceSheetDate, CountryFormationOrIncorporation, DateAuthorisationFinancialStatementsForIssue, DescriptionPrincipalActivities, DirectorSigningFinancialStatements
 INFO     most common numeric concepts no field reads (see accounts-concepts.tsv):
-INFO          200 filings  TradeCreditorsTradePayables
-INFO          183 filings  TradeDebtorsTradeReceivables
-INFO          173 filings  OtherDebtors
-INFO          123 filings  TotalInventories
-INFO          100 filings  IntangibleAssetsGrossCost
-INFO           99 filings  AccumulatedAmortisationImpairmentIntangibleAssets
-INFO           91 filings  PrepaymentsAccruedIncome
-INFO           78 filings  OtherRemainingBorrowings
-INFO           74 filings  ParValueShare
-INFO           64 filings  NumberSharesIssuedFullyPaid
-INFO           61 filings  FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases
-INFO           53 filings  TaxTaxCreditOnProfitOrLossOnOrdinaryActivities
-INFO           47 filings  AdministrativeExpenses
-INFO           42 filings  OtherDisposalsIntangibleAssets
-INFO           41 filings  FinanceLeaseLiabilitiesPresentValueTotal
-INFO           41 filings  FinishedGoodsGoodsForResale
-INFO           41 filings  OtherDisposalsDecreaseInAmortisationImpairmentIntangibleAssets
-INFO           41 filings  WagesSalaries
-INFO           40 filings  CostSales
-INFO           39 filings  InvestmentsFixedAssets
-INFO           38 filings  OtherInterestReceivableSimilarIncomeFinanceIncome
-INFO           37 filings  PensionOtherPost-employmentBenefitCostsOtherPensionCosts
-INFO           35 filings  BankBorrowings
-INFO           35 filings  OtherDisposalsPropertyPlantEquipment
-INFO           35 filings  TaxExpenseCreditApplicableTaxRate
-INFO     wrote 386 rows to club_finances.csv
+INFO          208 filings  TradeCreditorsTradePayables
+INFO          191 filings  TradeDebtorsTradeReceivables
+INFO          179 filings  OtherDebtors
+INFO          126 filings  TotalInventories
+INFO          104 filings  IntangibleAssetsGrossCost
+INFO          103 filings  AccumulatedAmortisationImpairmentIntangibleAssets
+INFO           93 filings  PrepaymentsAccruedIncome
+INFO           80 filings  OtherRemainingBorrowings
+INFO           76 filings  ParValueShare
+INFO           66 filings  NumberSharesIssuedFullyPaid
+INFO           63 filings  FutureMinimumLeasePaymentsUnderNon-cancellableOperatingLeases
+INFO           55 filings  TaxTaxCreditOnProfitOrLossOnOrdinaryActivities
+INFO           48 filings  AdministrativeExpenses
+INFO           43 filings  FinishedGoodsGoodsForResale
+INFO           43 filings  InvestmentsFixedAssets
+INFO           43 filings  OtherDisposalsIntangibleAssets
+INFO           43 filings  WagesSalaries
+INFO           42 filings  CostSales
+INFO           42 filings  FinanceLeaseLiabilitiesPresentValueTotal
+INFO           42 filings  OtherDisposalsDecreaseInAmortisationImpairmentIntangibleAssets
+INFO           39 filings  OtherInterestReceivableSimilarIncomeFinanceIncome
+INFO           39 filings  PensionOtherPost-employmentBenefitCostsOtherPensionCosts
+INFO           37 filings  OtherDisposalsPropertyPlantEquipment
+INFO           36 filings  BankBorrowings
+INFO           36 filings  TaxExpenseCreditApplicableTaxRate
+INFO     wrote 396 rows to club_finances.csv
 INFO     link check: filing document HTTP 200 - https://find-and-update.company-information.service.gov.uk/company/01287721/filing-history/MzUxMjk0MjMwN2FkaXF6a2N4/document?format=pdf&download=0
 INFO     link check: accounts list HTTP 200 - https://find-and-update.company-information.service.gov.uk/company/01287721/filing-history?category=accounts
 
 INFO     78 of 101 filings gave a balance sheet that adds up -> figures.tsv
-INFO     cross-check: prior-year net assets agree with the earlier filing's own in 30 of 32 pairs (a restated year is expected to differ)
+INFO     cross-check: prior-year net assets agree with the earlier filing's own in 28 of 32 pairs (a restated year is expected to differ)
 INFO         brighton-and-hove-albion-fc plain: -768,000 in the latest, -23,665,000 in its own filing
 INFO         cardiff-city-fc group: -31,041,000 in the latest, -30,772,000 in its own filing
+INFO         norwich-city-fc group: 4,208,000 in the latest, 4,692,000 in its own filing
+INFO         norwich-city-fc company: 4,352,000 in the latest, 4,836,000 in its own filing
 INFO         basingstoke-town-fc__2               no balance sheet found
 INFO         birmingham-city-fc__1                no balance sheet found
 INFO         birmingham-city-fc__2                no balance sheet found
@@ -127,7 +129,7 @@ INFO         tottenham-hotspur-fc__1              company: does not balance: I1,
 INFO         tottenham-hotspur-fc__2              company: does not balance: I1,I3
 INFO         truro-city-fc__1                     plain: only 1 identity checkable
 INFO         truro-city-fc__2                     plain: only 1 identity checkable
-INFO           35 filings  BankBorrowings
-INFO           35 filings  OtherDisposalsPropertyPlantEquipment
-INFO           35 filings  TaxExpenseCreditApplicableTaxRate
-INFO     wrote 386 rows to club_finances.csv
+INFO           37 filings  OtherDisposalsPropertyPlantEquipment
+INFO           36 filings  BankBorrowings
+INFO           36 filings  TaxExpenseCreditApplicableTaxRate
+INFO     wrote 397 rows to club_finances.csv
