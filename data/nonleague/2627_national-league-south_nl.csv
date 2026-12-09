@@ -49,8 +49,10 @@ national-league-south,,Chesham United,Folkestone Invicta,2,2,D
 national-league-south,,Chesham United,Hampton & Richmond Borough,2,0,H
 national-league-south,,Chesham United,Maidenhead United,0,4,A
 national-league-south,,Chesham United,Walton & Hersham,2,0,H
+national-league-south,,Chesham United,Weston-super-Mare,2,0,H
 national-league-south,,Dagenham & Redbridge,Billericay Town,2,2,D
 national-league-south,,Dagenham & Redbridge,Chesham United,2,0,H
+national-league-south,,Dagenham & Redbridge,Dorking Wanderers,0,3,A
 national-league-south,,Dagenham & Redbridge,Dover Athletic,0,1,A
 national-league-south,,Dagenham & Redbridge,Farnham Town,2,1,H
 national-league-south,,Dagenham & Redbridge,Folkestone Invicta,3,1,H
@@ -86,6 +88,7 @@ national-league-south,,Ebbsfleet United,Hemel Hempstead Town,0,0,D
 national-league-south,,Ebbsfleet United,Horsham,2,2,D
 national-league-south,,Ebbsfleet United,Maidenhead United,4,0,H
 national-league-south,,Ebbsfleet United,Salisbury,1,1,D
+national-league-south,,Ebbsfleet United,Slough Town,2,0,H
 national-league-south,,Ebbsfleet United,Torquay United,2,1,H
 national-league-south,,Ebbsfleet United,Weston-super-Mare,6,1,H
 national-league-south,,Farnborough,Chesham United,1,0,H
@@ -141,6 +144,7 @@ national-league-south,,Horsham,Farnham Town,1,2,A
 national-league-south,,Horsham,Hampton & Richmond Borough,2,0,H
 national-league-south,,Horsham,Maidstone United,1,2,A
 national-league-south,,Horsham,Salisbury,0,0,D
+national-league-south,,Horsham,Torquay United,1,3,A
 national-league-south,,Horsham,Truro City,1,0,H
 national-league-south,,Horsham,Walton & Hersham,1,0,H
 national-league-south,,Horsham,Weston-super-Mare,2,1,H
@@ -154,6 +158,7 @@ national-league-south,,Maidenhead United,Folkestone Invicta,2,2,D
 national-league-south,,Maidenhead United,Horsham,1,1,D
 national-league-south,,Maidenhead United,Tonbridge Angels,0,1,A
 national-league-south,,Maidenhead United,Torquay United,0,4,A
+national-league-south,,Maidenhead United,Truro City,1,6,A
 national-league-south,,Maidstone United,Chesham United,5,1,H
 national-league-south,,Maidstone United,Ebbsfleet United,1,3,A
 national-league-south,,Maidstone United,Farnborough,1,2,A
@@ -183,6 +188,7 @@ national-league-south,,Slough Town,Hemel Hempstead Town,0,2,A
 national-league-south,,Slough Town,Horsham,1,2,A
 national-league-south,,Slough Town,Tonbridge Angels,1,0,H
 national-league-south,,Slough Town,Walton & Hersham,3,1,H
+national-league-south,,Tonbridge Angels,Braintree Town,3,0,H
 national-league-south,,Tonbridge Angels,Chesham United,2,0,H
 national-league-south,,Tonbridge Angels,Dorking Wanderers,5,2,H
 national-league-south,,Tonbridge Angels,Ebbsfleet United,1,2,A
@@ -219,6 +225,7 @@ national-league-south,,Walton & Hersham,Dagenham & Redbridge,0,2,A
 national-league-south,,Walton & Hersham,Dorking Wanderers,1,4,A
 national-league-south,,Walton & Hersham,Ebbsfleet United,0,2,A
 national-league-south,,Walton & Hersham,Farnborough,2,2,D
+national-league-south,,Walton & Hersham,Folkestone Invicta,1,1,D
 national-league-south,,Walton & Hersham,Maidstone United,0,3,A
 national-league-south,,Walton & Hersham,Salisbury,0,2,A
 national-league-south,,Walton & Hersham,Torquay United,0,3,A
