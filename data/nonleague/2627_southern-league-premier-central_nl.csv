@@ -15,6 +15,7 @@ southern-league-premier-central,,Anstey Nomads,Bishop's Stortford,4,1,H
 southern-league-premier-central,,Anstey Nomads,Kettering Town,1,0,H
 southern-league-premier-central,,Anstey Nomads,Leighton Town,2,0,H
 southern-league-premier-central,,Anstey Nomads,Leiston,1,1,D
+southern-league-premier-central,,Anstey Nomads,Racing Club Warwick,3,0,H
 southern-league-premier-central,,Anstey Nomads,Real Bedford,1,2,A
 southern-league-premier-central,,Anstey Nomads,Redditch United,2,1,H
 southern-league-premier-central,,Anstey Nomads,Rushall Olympic,3,2,H
@@ -95,6 +96,7 @@ southern-league-premier-central,,Kettering Town,Stamford,5,0,H
 southern-league-premier-central,,Kettering Town,Stratford Town,1,0,H
 southern-league-premier-central,,Leamington,Alvechurch,2,2,D
 southern-league-premier-central,,Leamington,Anstey Nomads,1,1,D
+southern-league-premier-central,,Leamington,Bishop's Stortford,2,2,D
 southern-league-premier-central,,Leamington,Bromsgrove Sporting,2,3,A
 southern-league-premier-central,,Leamington,Halesowen Town,0,3,A
 southern-league-premier-central,,Leamington,Hitchin Town,4,0,H
@@ -116,6 +118,7 @@ southern-league-premier-central,,Leighton Town,Rushall Olympic,0,3,A
 southern-league-premier-central,,Leighton Town,Stratford Town,2,2,D
 southern-league-premier-central,,Leighton Town,Worcester City,2,1,H
 southern-league-premier-central,,Leiston,Alvechurch,1,3,A
+southern-league-premier-central,,Leiston,Banbury United,1,2,A
 southern-league-premier-central,,Leiston,Bishop's Stortford,3,1,H
 southern-league-premier-central,,Leiston,Halesowen Town,3,2,H
 southern-league-premier-central,,Leiston,Leighton Town,4,2,H
@@ -177,6 +180,7 @@ southern-league-premier-central,,Redditch United,Leighton Town,1,1,D
 southern-league-premier-central,,Redditch United,Needham Market,3,3,D
 southern-league-premier-central,,Redditch United,Peterborough Sports,0,1,A
 southern-league-premier-central,,Redditch United,Racing Club Warwick,2,1,H
+southern-league-premier-central,,Redditch United,Real Bedford,1,3,A
 southern-league-premier-central,,Rushall Olympic,Alvechurch,0,1,A
 southern-league-premier-central,,Rushall Olympic,Banbury United,3,2,H
 southern-league-premier-central,,Rushall Olympic,Bishop's Stortford,2,1,H
@@ -185,9 +189,11 @@ southern-league-premier-central,,Rushall Olympic,Hitchin Town,2,1,H
 southern-league-premier-central,,Rushall Olympic,Kettering Town,3,2,H
 southern-league-premier-central,,Rushall Olympic,Leamington,3,1,H
 southern-league-premier-central,,Rushall Olympic,Needham Market,5,3,H
+southern-league-premier-central,,Rushall Olympic,Peterborough Sports,1,1,D
 southern-league-premier-central,,Rushall Olympic,Racing Club Warwick,0,1,A
 southern-league-premier-central,,Rushall Olympic,Redditch United,0,1,A
 southern-league-premier-central,,Rushall Olympic,Worcester City,1,0,H
+southern-league-premier-central,,Stamford,Alvechurch,0,0,D
 southern-league-premier-central,,Stamford,Bishop's Stortford,0,3,A
 southern-league-premier-central,,Stamford,Bury Town,0,1,A
 southern-league-premier-central,,Stamford,Halesowen Town,0,4,A
@@ -197,6 +203,7 @@ southern-league-premier-central,,Stamford,Real Bedford,0,4,A
 southern-league-premier-central,,Stamford,Rushall Olympic,0,3,A
 southern-league-premier-central,,Stamford,Stratford Town,0,0,D
 southern-league-premier-central,,Stourbridge,Alvechurch,1,2,A
+southern-league-premier-central,,Stourbridge,Hitchin Town,1,2,A
 southern-league-premier-central,,Stourbridge,Kettering Town,4,1,H
 southern-league-premier-central,,Stourbridge,Leamington,0,2,A
 southern-league-premier-central,,Stourbridge,Leighton Town,2,1,H
@@ -223,6 +230,7 @@ southern-league-premier-central,,Worcester City,Bromsgrove Sporting,0,1,A
 southern-league-premier-central,,Worcester City,Bury Town,0,5,A
 southern-league-premier-central,,Worcester City,Kettering Town,2,1,H
 southern-league-premier-central,,Worcester City,Leiston,2,1,H
+southern-league-premier-central,,Worcester City,Needham Market,3,1,H
 southern-league-premier-central,,Worcester City,Racing Club Warwick,2,1,H
 southern-league-premier-central,,Worcester City,Real Bedford,4,1,H
 southern-league-premier-central,,Worcester City,Stamford,1,0,H

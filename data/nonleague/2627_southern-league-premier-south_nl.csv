@@ -10,6 +10,7 @@ southern-league-premier-south,,Basingstoke Town,Malvern Town,4,1,H
 southern-league-premier-south,,Basingstoke Town,Plymouth Parkway,2,0,H
 southern-league-premier-south,,Basingstoke Town,Sholing,3,2,H
 southern-league-premier-south,,Basingstoke Town,Uxbridge,0,2,A
+southern-league-premier-south,,Basingstoke Town,Yate Town,3,0,H
 southern-league-premier-south,,Bath City,Chippenham Town,2,0,H
 southern-league-premier-south,,Bath City,Gosport Borough,1,2,A
 southern-league-premier-south,,Bath City,Hanwell Town,0,0,D
@@ -29,6 +30,7 @@ southern-league-premier-south,,Berkhamsted,Havant & Waterlooville,2,0,H
 southern-league-premier-south,,Berkhamsted,Poole Town,2,3,A
 southern-league-premier-south,,Berkhamsted,Sholing,1,1,D
 southern-league-premier-south,,Berkhamsted,Uxbridge,1,0,H
+southern-league-premier-south,,Bracknell Town,Bath City,1,2,A
 southern-league-premier-south,,Bracknell Town,Berkhamsted,1,2,A
 southern-league-premier-south,,Bracknell Town,Chertsey Town,1,2,A
 southern-league-premier-south,,Bracknell Town,Chichester City,1,0,H
@@ -47,6 +49,7 @@ southern-league-premier-south,,Chertsey Town,Chichester City,2,1,H
 southern-league-premier-south,,Chertsey Town,Chippenham Town,2,2,D
 southern-league-premier-south,,Chertsey Town,Evesham United,2,0,H
 southern-league-premier-south,,Chertsey Town,Frome Town,1,2,A
+southern-league-premier-south,,Chertsey Town,Havant & Waterlooville,1,1,D
 southern-league-premier-south,,Chertsey Town,Malvern Town,5,0,H
 southern-league-premier-south,,Chertsey Town,Poole Town,1,3,A
 southern-league-premier-south,,Chertsey Town,Yate Town,1,1,D
@@ -59,6 +62,7 @@ southern-league-premier-south,,Chichester City,Hanworth Villa,1,2,A
 southern-league-premier-south,,Chichester City,Havant & Waterlooville,3,2,H
 southern-league-premier-south,,Chichester City,Plymouth Parkway,3,1,H
 southern-league-premier-south,,Chichester City,Poole Town,1,2,A
+southern-league-premier-south,,Chichester City,Taunton Town,3,1,H
 southern-league-premier-south,,Chichester City,Uxbridge,2,0,H
 southern-league-premier-south,,Chippenham Town,Bath City,3,4,A
 southern-league-premier-south,,Chippenham Town,Berkhamsted,1,2,A
@@ -66,6 +70,7 @@ southern-league-premier-south,,Chippenham Town,Bracknell Town,1,1,D
 southern-league-premier-south,,Chippenham Town,Evesham United,4,2,H
 southern-league-premier-south,,Chippenham Town,Frome Town,0,2,A
 southern-league-premier-south,,Chippenham Town,Gosport Borough,2,0,H
+southern-league-premier-south,,Chippenham Town,Hanwell Town,0,2,A
 southern-league-premier-south,,Chippenham Town,Havant & Waterlooville,3,2,H
 southern-league-premier-south,,Chippenham Town,Plymouth Parkway,3,2,H
 southern-league-premier-south,,Chippenham Town,Poole Town,1,4,A
@@ -81,6 +86,7 @@ southern-league-premier-south,,Evesham United,Gosport Borough,5,3,H
 southern-league-premier-south,,Evesham United,Plymouth Parkway,1,3,A
 southern-league-premier-south,,Evesham United,Poole Town,0,3,A
 southern-league-premier-south,,Evesham United,Taunton Town,1,4,A
+southern-league-premier-south,,Evesham United,Wimborne Town,1,3,A
 southern-league-premier-south,,Evesham United,Yate Town,0,3,A
 southern-league-premier-south,,Frome Town,Bath City,1,0,H
 southern-league-premier-south,,Frome Town,Chichester City,2,3,A
@@ -97,6 +103,7 @@ southern-league-premier-south,,Gloucester City,Berkhamsted,2,2,D
 southern-league-premier-south,,Gloucester City,Chertsey Town,0,1,A
 southern-league-premier-south,,Gloucester City,Chichester City,1,4,A
 southern-league-premier-south,,Gloucester City,Evesham United,1,2,A
+southern-league-premier-south,,Gloucester City,Gosport Borough,1,0,H
 southern-league-premier-south,,Gloucester City,Hanwell Town,1,0,H
 southern-league-premier-south,,Gloucester City,Malvern Town,3,2,H
 southern-league-premier-south,,Gloucester City,Plymouth Parkway,1,1,D
@@ -150,8 +157,10 @@ southern-league-premier-south,,Malvern Town,Gloucester City,5,2,H
 southern-league-premier-south,,Malvern Town,Hanwell Town,2,2,D
 southern-league-premier-south,,Malvern Town,Hanworth Villa,3,2,H
 southern-league-premier-south,,Malvern Town,Havant & Waterlooville,1,0,H
+southern-league-premier-south,,Malvern Town,Poole Town,1,2,A
 southern-league-premier-south,,Malvern Town,Wimborne Town,0,3,A
 southern-league-premier-south,,Malvern Town,Yate Town,3,2,H
+southern-league-premier-south,,Plymouth Parkway,Berkhamsted,2,1,H
 southern-league-premier-south,,Plymouth Parkway,Bracknell Town,7,0,H
 southern-league-premier-south,,Plymouth Parkway,Frome Town,2,0,H
 southern-league-premier-south,,Plymouth Parkway,Gloucester City,1,0,H
@@ -179,6 +188,7 @@ southern-league-premier-south,,Sholing,Chichester City,2,3,A
 southern-league-premier-south,,Sholing,Chippenham Town,1,1,D
 southern-league-premier-south,,Sholing,Evesham United,1,0,H
 southern-league-premier-south,,Sholing,Gosport Borough,1,0,H
+southern-league-premier-south,,Sholing,Hanworth Villa,1,2,A
 southern-league-premier-south,,Sholing,Malvern Town,4,2,H
 southern-league-premier-south,,Sholing,Plymouth Parkway,1,3,A
 southern-league-premier-south,,Sholing,Uxbridge,4,2,H
