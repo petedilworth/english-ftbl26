@@ -1,0 +1,329 @@
+{
+  "edition": "review-top",
+  "date": "2026-12-14",
+  "subject": "The weekend reviewed \u2014 Premier League and Championship: 55 results",
+  "claims": [],
+  "table": {
+    "arsenal-fc": {
+      "tier": 1,
+      "position": 1,
+      "points": 34,
+      "played": 15
+    },
+    "aston-villa-fc": {
+      "tier": 1,
+      "position": 9,
+      "points": 22,
+      "played": 15
+    },
+    "bournemouth-fc": {
+      "tier": 1,
+      "position": 11,
+      "points": 22,
+      "played": 15
+    },
+    "brentford-fc": {
+      "tier": 1,
+      "position": 5,
+      "points": 25,
+      "played": 15
+    },
+    "brighton-and-hove-albion-fc": {
+      "tier": 1,
+      "position": 3,
+      "points": 27,
+      "played": 15
+    },
+    "chelsea-fc": {
+      "tier": 1,
+      "position": 8,
+      "points": 23,
+      "played": 15
+    },
+    "coventry-city-fc": {
+      "tier": 1,
+      "position": 15,
+      "points": 15,
+      "played": 15
+    },
+    "crystal-palace-fc": {
+      "tier": 1,
+      "position": 20,
+      "points": 11,
+      "played": 15
+    },
+    "everton-fc": {
+      "tier": 1,
+      "position": 13,
+      "points": 18,
+      "played": 15
+    },
+    "fulham-fc": {
+      "tier": 1,
+      "position": 16,
+      "points": 13,
+      "played": 15
+    },
+    "hull-city-fc": {
+      "tier": 1,
+      "position": 6,
+      "points": 24,
+      "played": 15
+    },
+    "ipswich-town-fc": {
+      "tier": 1,
+      "position": 18,
+      "points": 12,
+      "played": 15
+    },
+    "leeds-united-fc": {
+      "tier": 1,
+      "position": 7,
+      "points": 24,
+      "played": 15
+    },
+    "liverpool-fc": {
+      "tier": 1,
+      "position": 4,
+      "points": 26,
+      "played": 15
+    },
+    "manchester-city-fc": {
+      "tier": 1,
+      "position": 2,
+      "points": 28,
+      "played": 15
+    },
+    "manchester-united-fc": {
+      "tier": 1,
+      "position": 19,
+      "points": 11,
+      "played": 15
+    },
+    "newcastle-united-fc": {
+      "tier": 1,
+      "position": 10,
+      "points": 22,
+      "played": 15
+    },
+    "nottingham-forest-fc": {
+      "tier": 1,
+      "position": 14,
+      "points": 15,
+      "played": 15
+    },
+    "sunderland-afc": {
+      "tier": 1,
+      "position": 17,
+      "points": 13,
+      "played": 15
+    },
+    "tottenham-hotspur-fc": {
+      "tier": 1,
+      "position": 12,
+      "points": 20,
+      "played": 15
+    },
+    "birmingham-city-fc": {
+      "tier": 2,
+      "position": 5,
+      "points": 36,
+      "played": 21
+    },
+    "blackburn-rovers-fc": {
+      "tier": 2,
+      "position": 15,
+      "points": 29,
+      "played": 21
+    },
+    "bolton-wanderers-fc": {
+      "tier": 2,
+      "position": 11,
+      "points": 30,
+      "played": 21
+    },
+    "bristol-city-fc": {
+      "tier": 2,
+      "position": 20,
+      "points": 19,
+      "played": 21
+    },
+    "burnley-fc": {
+      "tier": 2,
+      "position": 23,
+      "points": 16,
+      "played": 21
+    },
+    "cardiff-city-fc": {
+      "tier": 2,
+      "position": 16,
+      "points": 25,
+      "played": 21
+    },
+    "charlton-athletic-fc": {
+      "tier": 2,
+      "position": 17,
+      "points": 24,
+      "played": 21
+    },
+    "derby-county-fc": {
+      "tier": 2,
+      "position": 21,
+      "points": 18,
+      "played": 21
+    },
+    "lincoln-city-fc": {
+      "tier": 2,
+      "position": 19,
+      "points": 20,
+      "played": 21
+    },
+    "middlesbrough-fc": {
+      "tier": 2,
+      "position": 1,
+      "points": 42,
+      "played": 21
+    },
+    "millwall-fc": {
+      "tier": 2,
+      "position": 18,
+      "points": 23,
+      "played": 21
+    },
+    "norwich-city-fc": {
+      "tier": 2,
+      "position": 12,
+      "points": 29,
+      "played": 21
+    },
+    "portsmouth-fc": {
+      "tier": 2,
+      "position": 14,
+      "points": 29,
+      "played": 21
+    },
+    "preston-north-end-fc": {
+      "tier": 2,
+      "position": 24,
+      "points": 14,
+      "played": 21
+    },
+    "queens-park-rangers-fc": {
+      "tier": 2,
+      "position": 9,
+      "points": 32,
+      "played": 21
+    },
+    "sheffield-united-fc": {
+      "tier": 2,
+      "position": 8,
+      "points": 32,
+      "played": 21
+    },
+    "southampton-fc": {
+      "tier": 2,
+      "position": 6,
+      "points": 36,
+      "played": 21
+    },
+    "stoke-city-fc": {
+      "tier": 2,
+      "position": 3,
+      "points": 41,
+      "played": 21
+    },
+    "swansea-city-fc": {
+      "tier": 2,
+      "position": 7,
+      "points": 34,
+      "played": 21
+    },
+    "watford-fc": {
+      "tier": 2,
+      "position": 22,
+      "points": 17,
+      "played": 21
+    },
+    "west-bromwich-albion-fc": {
+      "tier": 2,
+      "position": 4,
+      "points": 39,
+      "played": 21
+    },
+    "west-ham-united-fc": {
+      "tier": 2,
+      "position": 10,
+      "points": 31,
+      "played": 21
+    },
+    "wolverhampton-wanderers-fc": {
+      "tier": 2,
+      "position": 2,
+      "points": 42,
+      "played": 21
+    },
+    "wrexham-fc": {
+      "tier": 2,
+      "position": 13,
+      "points": 29,
+      "played": 21
+    }
+  },
+  "covered": [
+    "2026-12-04|sheffield-united-fc|west-ham-united-fc",
+    "2026-12-05|aston-villa-fc|crystal-palace-fc",
+    "2026-12-05|bolton-wanderers-fc|blackburn-rovers-fc",
+    "2026-12-05|bournemouth-fc|hull-city-fc",
+    "2026-12-05|brentford-fc|manchester-city-fc",
+    "2026-12-05|bristol-city-fc|swansea-city-fc",
+    "2026-12-05|cardiff-city-fc|lincoln-city-fc",
+    "2026-12-05|charlton-athletic-fc|birmingham-city-fc",
+    "2026-12-05|chelsea-fc|liverpool-fc",
+    "2026-12-05|leeds-united-fc|ipswich-town-fc",
+    "2026-12-05|manchester-united-fc|coventry-city-fc",
+    "2026-12-05|middlesbrough-fc|derby-county-fc",
+    "2026-12-05|norwich-city-fc|wrexham-fc",
+    "2026-12-05|nottingham-forest-fc|brighton-and-hove-albion-fc",
+    "2026-12-05|portsmouth-fc|west-bromwich-albion-fc",
+    "2026-12-05|stoke-city-fc|queens-park-rangers-fc",
+    "2026-12-05|watford-fc|millwall-fc",
+    "2026-12-05|wolverhampton-wanderers-fc|southampton-fc",
+    "2026-12-06|burnley-fc|preston-north-end-fc",
+    "2026-12-06|everton-fc|fulham-fc",
+    "2026-12-06|newcastle-united-fc|sunderland-afc",
+    "2026-12-06|tottenham-hotspur-fc|arsenal-fc",
+    "2026-12-08|birmingham-city-fc|watford-fc",
+    "2026-12-08|blackburn-rovers-fc|norwich-city-fc",
+    "2026-12-08|millwall-fc|sheffield-united-fc",
+    "2026-12-08|queens-park-rangers-fc|wolverhampton-wanderers-fc",
+    "2026-12-08|swansea-city-fc|bolton-wanderers-fc",
+    "2026-12-08|west-bromwich-albion-fc|cardiff-city-fc",
+    "2026-12-08|west-ham-united-fc|middlesbrough-fc",
+    "2026-12-08|wrexham-fc|charlton-athletic-fc",
+    "2026-12-09|derby-county-fc|bristol-city-fc",
+    "2026-12-09|lincoln-city-fc|stoke-city-fc",
+    "2026-12-09|preston-north-end-fc|portsmouth-fc",
+    "2026-12-09|southampton-fc|burnley-fc",
+    "2026-12-11|bolton-wanderers-fc|wrexham-fc",
+    "2026-12-12|blackburn-rovers-fc|derby-county-fc",
+    "2026-12-12|cardiff-city-fc|southampton-fc",
+    "2026-12-12|charlton-athletic-fc|swansea-city-fc",
+    "2026-12-12|fulham-fc|brentford-fc",
+    "2026-12-12|ipswich-town-fc|newcastle-united-fc",
+    "2026-12-12|liverpool-fc|leeds-united-fc",
+    "2026-12-12|manchester-city-fc|chelsea-fc",
+    "2026-12-12|portsmouth-fc|birmingham-city-fc",
+    "2026-12-12|preston-north-end-fc|middlesbrough-fc",
+    "2026-12-12|queens-park-rangers-fc|watford-fc",
+    "2026-12-12|sheffield-united-fc|burnley-fc",
+    "2026-12-12|stoke-city-fc|west-bromwich-albion-fc",
+    "2026-12-12|west-ham-united-fc|bristol-city-fc",
+    "2026-12-12|wolverhampton-wanderers-fc|millwall-fc",
+    "2026-12-13|arsenal-fc|bournemouth-fc",
+    "2026-12-13|brighton-and-hove-albion-fc|everton-fc",
+    "2026-12-13|coventry-city-fc|aston-villa-fc",
+    "2026-12-13|crystal-palace-fc|manchester-united-fc",
+    "2026-12-13|lincoln-city-fc|norwich-city-fc",
+    "2026-12-13|sunderland-afc|nottingham-forest-fc"
+  ]
+}
