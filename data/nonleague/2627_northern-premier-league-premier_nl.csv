@@ -8,11 +8,13 @@ northern-premier-league-premier,,Alfreton Town,FC United of Manchester,1,0,H
 northern-premier-league-premier,,Alfreton Town,Gainsborough Trinity,2,1,H
 northern-premier-league-premier,,Alfreton Town,Guiseley,1,0,H
 northern-premier-league-premier,,Alfreton Town,Hyde United,4,0,H
+northern-premier-league-premier,,Alfreton Town,Lancaster City,1,1,D
 northern-premier-league-premier,,Alfreton Town,Warrington Rylands 1906,1,2,A
 northern-premier-league-premier,,Alfreton Town,Warrington Town,1,1,D
 northern-premier-league-premier,,Ashton United,Alfreton Town,0,0,D
 northern-premier-league-premier,,Ashton United,Bury,0,2,A
 northern-premier-league-premier,,Ashton United,Cleethorpes Town,0,1,A
+northern-premier-league-premier,,Ashton United,FC United of Manchester,0,1,A
 northern-premier-league-premier,,Ashton United,Gainsborough Trinity,1,2,A
 northern-premier-league-premier,,Ashton United,Ilkeston Town,1,1,D
 northern-premier-league-premier,,Ashton United,Lancaster City,4,1,H
@@ -40,6 +42,7 @@ northern-premier-league-premier,,Bamber Bridge,Cleethorpes Town,0,1,A
 northern-premier-league-premier,,Bamber Bridge,Curzon Ashton,2,4,A
 northern-premier-league-premier,,Bamber Bridge,FC United of Manchester,1,1,D
 northern-premier-league-premier,,Bamber Bridge,Hyde United,4,4,D
+northern-premier-league-premier,,Bamber Bridge,Ilkeston Town,3,0,H
 northern-premier-league-premier,,Bamber Bridge,Quorn,2,4,A
 northern-premier-league-premier,,Bamber Bridge,Warrington Town,0,1,A
 northern-premier-league-premier,,Bamber Bridge,Workington,1,2,A
@@ -52,6 +55,7 @@ northern-premier-league-premier,,Bury,Lancaster City,0,1,A
 northern-premier-league-premier,,Bury,Leek Town,5,3,H
 northern-premier-league-premier,,Bury,Redcar Athletic,2,2,D
 northern-premier-league-premier,,Bury,Warrington Rylands 1906,1,0,H
+northern-premier-league-premier,,Bury,Whitby Town,1,0,H
 northern-premier-league-premier,,Bury,Workington,1,2,A
 northern-premier-league-premier,,Cleethorpes Town,Alfreton Town,2,1,H
 northern-premier-league-premier,,Cleethorpes Town,Avro,1,0,H
@@ -59,6 +63,7 @@ northern-premier-league-premier,,Cleethorpes Town,Bamber Bridge,2,0,H
 northern-premier-league-premier,,Cleethorpes Town,Curzon Ashton,1,3,A
 northern-premier-league-premier,,Cleethorpes Town,FC United of Manchester,3,2,H
 northern-premier-league-premier,,Cleethorpes Town,Hyde United,1,0,H
+northern-premier-league-premier,,Cleethorpes Town,Leek Town,1,2,A
 northern-premier-league-premier,,Cleethorpes Town,Redcar Athletic,1,1,D
 northern-premier-league-premier,,Cleethorpes Town,Stockton Town,1,3,A
 northern-premier-league-premier,,Cleethorpes Town,Warrington Rylands 1906,3,0,H
@@ -113,6 +118,7 @@ northern-premier-league-premier,,Guiseley,Ashton United,4,1,H
 northern-premier-league-premier,,Guiseley,Bamber Bridge,3,0,H
 northern-premier-league-premier,,Guiseley,Bury,3,2,H
 northern-premier-league-premier,,Guiseley,Cleethorpes Town,2,1,H
+northern-premier-league-premier,,Guiseley,Hyde United,2,1,H
 northern-premier-league-premier,,Guiseley,Lancaster City,1,2,A
 northern-premier-league-premier,,Guiseley,Leek Town,4,1,H
 northern-premier-league-premier,,Guiseley,Quorn,4,1,H
@@ -170,6 +176,7 @@ northern-premier-league-premier,,Quorn,Ashton United,2,2,D
 northern-premier-league-premier,,Quorn,Avro,0,4,A
 northern-premier-league-premier,,Quorn,Bury,5,4,H
 northern-premier-league-premier,,Quorn,Cleethorpes Town,0,5,A
+northern-premier-league-premier,,Quorn,Emley,1,2,A
 northern-premier-league-premier,,Quorn,Gainsborough Trinity,2,2,D
 northern-premier-league-premier,,Quorn,Redcar Athletic,1,1,D
 northern-premier-league-premier,,Quorn,Stockton Town,2,3,A
@@ -183,6 +190,7 @@ northern-premier-league-premier,,Redcar Athletic,Bamber Bridge,4,0,H
 northern-premier-league-premier,,Redcar Athletic,Bury,0,0,D
 northern-premier-league-premier,,Redcar Athletic,Emley,0,0,D
 northern-premier-league-premier,,Redcar Athletic,FC United of Manchester,3,2,H
+northern-premier-league-premier,,Redcar Athletic,Gainsborough Trinity,3,3,D
 northern-premier-league-premier,,Redcar Athletic,Guiseley,2,2,D
 northern-premier-league-premier,,Redcar Athletic,Lancaster City,3,1,H
 northern-premier-league-premier,,Redcar Athletic,Leek Town,3,2,H
@@ -219,6 +227,7 @@ northern-premier-league-premier,,Warrington Town,Gainsborough Trinity,1,2,A
 northern-premier-league-premier,,Warrington Town,Hyde United,3,0,H
 northern-premier-league-premier,,Warrington Town,Ilkeston Town,3,2,H
 northern-premier-league-premier,,Warrington Town,Lancaster City,2,2,D
+northern-premier-league-premier,,Warrington Town,Stockton Town,2,2,D
 northern-premier-league-premier,,Warrington Town,Workington,2,2,D
 northern-premier-league-premier,,Whitby Town,Alfreton Town,1,4,A
 northern-premier-league-premier,,Whitby Town,Ashton United,0,3,A

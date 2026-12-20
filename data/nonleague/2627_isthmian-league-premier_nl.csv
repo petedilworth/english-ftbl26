@@ -8,9 +8,11 @@ isthmian-league-premier,,AFC Whyteleafe,Cheshunt,2,2,D
 isthmian-league-premier,,AFC Whyteleafe,Dartford,2,1,H
 isthmian-league-premier,,AFC Whyteleafe,Dulwich Hamlet,4,2,H
 isthmian-league-premier,,AFC Whyteleafe,Stanway Rovers,4,0,H
+isthmian-league-premier,,AFC Whyteleafe,Three Bridges,0,4,A
 isthmian-league-premier,,AFC Whyteleafe,Whitehawk,5,0,H
 isthmian-league-premier,,AFC Whyteleafe,Wingate & Finchley,2,2,D
 isthmian-league-premier,,Aveley,Chatham Town,1,0,H
+isthmian-league-premier,,Aveley,Cray Wanderers,3,0,H
 isthmian-league-premier,,Aveley,Dartford,4,3,H
 isthmian-league-premier,,Aveley,Eastbourne Borough,2,2,D
 isthmian-league-premier,,Aveley,Enfield Town,3,1,H
@@ -40,6 +42,7 @@ isthmian-league-premier,,Burgess Hill Town,Dulwich Hamlet,2,0,H
 isthmian-league-premier,,Burgess Hill Town,Eastbourne Borough,1,0,H
 isthmian-league-premier,,Burgess Hill Town,Enfield Town,0,6,A
 isthmian-league-premier,,Burgess Hill Town,Leatherhead,2,2,D
+isthmian-league-premier,,Burgess Hill Town,Lewes,2,2,D
 isthmian-league-premier,,Burgess Hill Town,Maldon & Tiptree,4,1,H
 isthmian-league-premier,,Burgess Hill Town,Ramsgate,2,2,D
 isthmian-league-premier,,Carshalton Athletic,AFC Whyteleafe,3,5,A
@@ -52,6 +55,7 @@ isthmian-league-premier,,Carshalton Athletic,Dartford,0,3,A
 isthmian-league-premier,,Carshalton Athletic,Eastbourne Borough,0,4,A
 isthmian-league-premier,,Carshalton Athletic,Enfield Town,1,2,A
 isthmian-league-premier,,Carshalton Athletic,St Albans City,0,1,A
+isthmian-league-premier,,Carshalton Athletic,Whitehawk,3,2,H
 isthmian-league-premier,,Carshalton Athletic,Wingate & Finchley,2,0,H
 isthmian-league-premier,,Chatham Town,Brentwood Town,3,0,H
 isthmian-league-premier,,Chatham Town,Burgess Hill Town,1,1,D
@@ -61,6 +65,7 @@ isthmian-league-premier,,Chatham Town,Leatherhead,0,1,A
 isthmian-league-premier,,Chatham Town,Lewes,3,2,H
 isthmian-league-premier,,Chatham Town,Maldon & Tiptree,3,3,D
 isthmian-league-premier,,Chatham Town,St Albans City,1,1,D
+isthmian-league-premier,,Chatham Town,Stanway Rovers,1,0,H
 isthmian-league-premier,,Chatham Town,Three Bridges,3,1,H
 isthmian-league-premier,,Chatham Town,Welling United,3,2,H
 isthmian-league-premier,,Chatham Town,Wingate & Finchley,2,3,A
@@ -101,6 +106,7 @@ isthmian-league-premier,,Dulwich Hamlet,Chatham Town,0,4,A
 isthmian-league-premier,,Dulwich Hamlet,Cheshunt,2,0,H
 isthmian-league-premier,,Dulwich Hamlet,Lewes,2,3,A
 isthmian-league-premier,,Dulwich Hamlet,Maldon & Tiptree,6,0,H
+isthmian-league-premier,,Dulwich Hamlet,Ramsgate,3,5,A
 isthmian-league-premier,,Dulwich Hamlet,Stanway Rovers,1,0,H
 isthmian-league-premier,,Dulwich Hamlet,Three Bridges,2,2,D
 isthmian-league-premier,,Dulwich Hamlet,Welling United,2,2,D
@@ -115,12 +121,14 @@ isthmian-league-premier,,Eastbourne Borough,Ramsgate,2,0,H
 isthmian-league-premier,,Eastbourne Borough,Stanway Rovers,1,0,H
 isthmian-league-premier,,Eastbourne Borough,Three Bridges,3,2,H
 isthmian-league-premier,,Eastbourne Borough,Welling United,1,0,H
+isthmian-league-premier,,Eastbourne Borough,Wingate & Finchley,4,3,H
 isthmian-league-premier,,Enfield Town,AFC Whyteleafe,0,2,A
 isthmian-league-premier,,Enfield Town,Chatham Town,4,0,H
 isthmian-league-premier,,Enfield Town,Cray Wanderers,3,2,H
 isthmian-league-premier,,Enfield Town,Dartford,0,2,A
 isthmian-league-premier,,Enfield Town,Dulwich Hamlet,3,0,H
 isthmian-league-premier,,Enfield Town,Eastbourne Borough,4,4,D
+isthmian-league-premier,,Enfield Town,Leatherhead,2,0,H
 isthmian-league-premier,,Enfield Town,Lewes,2,0,H
 isthmian-league-premier,,Enfield Town,Maldon & Tiptree,5,1,H
 isthmian-league-premier,,Enfield Town,Ramsgate,3,2,H
@@ -149,6 +157,7 @@ isthmian-league-premier,,Lewes,Wingate & Finchley,2,2,D
 isthmian-league-premier,,Maldon & Tiptree,AFC Whyteleafe,1,2,A
 isthmian-league-premier,,Maldon & Tiptree,Aveley,1,0,H
 isthmian-league-premier,,Maldon & Tiptree,Carshalton Athletic,2,3,A
+isthmian-league-premier,,Maldon & Tiptree,Cheshunt,1,0,H
 isthmian-league-premier,,Maldon & Tiptree,Cray Wanderers,1,5,A
 isthmian-league-premier,,Maldon & Tiptree,Dartford,1,2,A
 isthmian-league-premier,,Maldon & Tiptree,Dulwich Hamlet,1,1,D
@@ -172,6 +181,7 @@ isthmian-league-premier,,St Albans City,AFC Whyteleafe,3,4,A
 isthmian-league-premier,,St Albans City,Brentwood Town,5,1,H
 isthmian-league-premier,,St Albans City,Burgess Hill Town,3,1,H
 isthmian-league-premier,,St Albans City,Chatham Town,3,1,H
+isthmian-league-premier,,St Albans City,Dartford,0,1,A
 isthmian-league-premier,,St Albans City,Dulwich Hamlet,1,1,D
 isthmian-league-premier,,St Albans City,Eastbourne Borough,2,0,H
 isthmian-league-premier,,St Albans City,Lewes,0,2,A
