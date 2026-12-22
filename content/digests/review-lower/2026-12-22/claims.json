@@ -1,0 +1,482 @@
+{
+  "edition": "review-lower",
+  "date": "2026-12-22",
+  "subject": "The weekend reviewed \u2014 League One, League Two and the National League: 40 results",
+  "claims": [],
+  "table": {
+    "afc-wimbledon": {
+      "tier": 3,
+      "position": 20,
+      "points": 20,
+      "played": 19
+    },
+    "barnsley-fc": {
+      "tier": 3,
+      "position": 24,
+      "points": 12,
+      "played": 20
+    },
+    "blackpool-fc": {
+      "tier": 3,
+      "position": 23,
+      "points": 14,
+      "played": 19
+    },
+    "bradford-city-fc": {
+      "tier": 3,
+      "position": 4,
+      "points": 34,
+      "played": 19
+    },
+    "bromley-fc": {
+      "tier": 3,
+      "position": 22,
+      "points": 15,
+      "played": 19
+    },
+    "burton-albion-fc": {
+      "tier": 3,
+      "position": 15,
+      "points": 24,
+      "played": 20
+    },
+    "cambridge-united-fc": {
+      "tier": 3,
+      "position": 7,
+      "points": 30,
+      "played": 19
+    },
+    "doncaster-rovers-fc": {
+      "tier": 3,
+      "position": 16,
+      "points": 23,
+      "played": 19
+    },
+    "huddersfield-town-fc": {
+      "tier": 3,
+      "position": 1,
+      "points": 41,
+      "played": 19
+    },
+    "leicester-city-fc": {
+      "tier": 3,
+      "position": 8,
+      "points": 29,
+      "played": 19
+    },
+    "leyton-orient-fc": {
+      "tier": 3,
+      "position": 11,
+      "points": 26,
+      "played": 18
+    },
+    "luton-town-fc": {
+      "tier": 3,
+      "position": 5,
+      "points": 32,
+      "played": 19
+    },
+    "mansfield-town-fc": {
+      "tier": 3,
+      "position": 19,
+      "points": 21,
+      "played": 18
+    },
+    "mk-dons-fc": {
+      "tier": 3,
+      "position": 9,
+      "points": 28,
+      "played": 20
+    },
+    "notts-county-fc": {
+      "tier": 3,
+      "position": 13,
+      "points": 25,
+      "played": 18
+    },
+    "oxford-united-fc": {
+      "tier": 3,
+      "position": 2,
+      "points": 40,
+      "played": 20
+    },
+    "peterborough-united-fc": {
+      "tier": 3,
+      "position": 21,
+      "points": 16,
+      "played": 20
+    },
+    "plymouth-argyle-fc": {
+      "tier": 3,
+      "position": 12,
+      "points": 26,
+      "played": 20
+    },
+    "reading-fc": {
+      "tier": 3,
+      "position": 6,
+      "points": 31,
+      "played": 20
+    },
+    "sheffield-wednesday-fc": {
+      "tier": 3,
+      "position": 10,
+      "points": 28,
+      "played": 20
+    },
+    "stevenage-fc": {
+      "tier": 3,
+      "position": 18,
+      "points": 22,
+      "played": 18
+    },
+    "stockport-county-fc": {
+      "tier": 3,
+      "position": 3,
+      "points": 39,
+      "played": 20
+    },
+    "wigan-athletic-fc": {
+      "tier": 3,
+      "position": 17,
+      "points": 23,
+      "played": 20
+    },
+    "wycombe-wanderers-fc": {
+      "tier": 3,
+      "position": 14,
+      "points": 24,
+      "played": 19
+    },
+    "accrington-stanley-fc": {
+      "tier": 4,
+      "position": 13,
+      "points": 27,
+      "played": 20
+    },
+    "barnet-fc": {
+      "tier": 4,
+      "position": 1,
+      "points": 37,
+      "played": 19
+    },
+    "bristol-rovers-fc": {
+      "tier": 4,
+      "position": 21,
+      "points": 20,
+      "played": 20
+    },
+    "cheltenham-town-fc": {
+      "tier": 4,
+      "position": 14,
+      "points": 27,
+      "played": 20
+    },
+    "chesterfield-fc": {
+      "tier": 4,
+      "position": 3,
+      "points": 34,
+      "played": 20
+    },
+    "colchester-united-fc": {
+      "tier": 4,
+      "position": 18,
+      "points": 21,
+      "played": 20
+    },
+    "crawley-town-fc": {
+      "tier": 4,
+      "position": 23,
+      "points": 18,
+      "played": 19
+    },
+    "crewe-alexandra-fc": {
+      "tier": 4,
+      "position": 12,
+      "points": 28,
+      "played": 20
+    },
+    "exeter-city-fc": {
+      "tier": 4,
+      "position": 11,
+      "points": 28,
+      "played": 20
+    },
+    "fleetwood-town-fc": {
+      "tier": 4,
+      "position": 9,
+      "points": 30,
+      "played": 20
+    },
+    "gillingham-fc": {
+      "tier": 4,
+      "position": 10,
+      "points": 30,
+      "played": 20
+    },
+    "grimsby-town-fc": {
+      "tier": 4,
+      "position": 5,
+      "points": 31,
+      "played": 20
+    },
+    "newport-county-fc": {
+      "tier": 4,
+      "position": 15,
+      "points": 25,
+      "played": 20
+    },
+    "northampton-town-fc": {
+      "tier": 4,
+      "position": 20,
+      "points": 20,
+      "played": 20
+    },
+    "oldham-athletic-fc": {
+      "tier": 4,
+      "position": 19,
+      "points": 21,
+      "played": 20
+    },
+    "port-vale-fc": {
+      "tier": 4,
+      "position": 6,
+      "points": 31,
+      "played": 20
+    },
+    "rochdale-fc": {
+      "tier": 4,
+      "position": 16,
+      "points": 24,
+      "played": 20
+    },
+    "rotherham-united-fc": {
+      "tier": 4,
+      "position": 24,
+      "points": 16,
+      "played": 19
+    },
+    "salford-city-fc": {
+      "tier": 4,
+      "position": 2,
+      "points": 37,
+      "played": 20
+    },
+    "shrewsbury-town-fc": {
+      "tier": 4,
+      "position": 17,
+      "points": 24,
+      "played": 20
+    },
+    "swindon-town-fc": {
+      "tier": 4,
+      "position": 22,
+      "points": 20,
+      "played": 20
+    },
+    "tranmere-rovers-fc": {
+      "tier": 4,
+      "position": 4,
+      "points": 32,
+      "played": 20
+    },
+    "walsall-fc": {
+      "tier": 4,
+      "position": 7,
+      "points": 30,
+      "played": 19
+    },
+    "york-city-fc": {
+      "tier": 4,
+      "position": 8,
+      "points": 30,
+      "played": 20
+    },
+    "aldershot-town-fc": {
+      "tier": 5,
+      "position": 12,
+      "points": 30,
+      "played": 23
+    },
+    "altrincham-fc": {
+      "tier": 5,
+      "position": 9,
+      "points": 36,
+      "played": 23
+    },
+    "barrow-afc": {
+      "tier": 5,
+      "position": 8,
+      "points": 38,
+      "played": 21
+    },
+    "boreham-wood-fc": {
+      "tier": 5,
+      "position": 1,
+      "points": 55,
+      "played": 22
+    },
+    "boston-united-fc": {
+      "tier": 5,
+      "position": 22,
+      "points": 18,
+      "played": 23
+    },
+    "carlisle-united-fc": {
+      "tier": 5,
+      "position": 3,
+      "points": 41,
+      "played": 22
+    },
+    "eastleigh-fc": {
+      "tier": 5,
+      "position": 16,
+      "points": 28,
+      "played": 23
+    },
+    "forest-green-rovers-fc": {
+      "tier": 5,
+      "position": 17,
+      "points": 27,
+      "played": 20
+    },
+    "fylde-afc": {
+      "tier": 5,
+      "position": 7,
+      "points": 39,
+      "played": 22
+    },
+    "gateshead-fc": {
+      "tier": 5,
+      "position": 24,
+      "points": 11,
+      "played": 22
+    },
+    "fc-halifax-town": {
+      "tier": 5,
+      "position": 10,
+      "points": 35,
+      "played": 22
+    },
+    "harrogate-town-afc": {
+      "tier": 5,
+      "position": 4,
+      "points": 40,
+      "played": 22
+    },
+    "hartlepool-united-fc": {
+      "tier": 5,
+      "position": 18,
+      "points": 27,
+      "played": 23
+    },
+    "hornchurch-fc": {
+      "tier": 5,
+      "position": 15,
+      "points": 29,
+      "played": 23
+    },
+    "kidderminster-harriers-fc": {
+      "tier": 5,
+      "position": 13,
+      "points": 29,
+      "played": 22
+    },
+    "scunthorpe-united-fc": {
+      "tier": 5,
+      "position": 23,
+      "points": 15,
+      "played": 21
+    },
+    "solihull-moors-fc": {
+      "tier": 5,
+      "position": 20,
+      "points": 25,
+      "played": 23
+    },
+    "southend-united-fc": {
+      "tier": 5,
+      "position": 2,
+      "points": 42,
+      "played": 23
+    },
+    "sutton-united-fc": {
+      "tier": 5,
+      "position": 14,
+      "points": 29,
+      "played": 22
+    },
+    "tamworth-fc": {
+      "tier": 5,
+      "position": 21,
+      "points": 22,
+      "played": 22
+    },
+    "wealdstone-fc": {
+      "tier": 5,
+      "position": 19,
+      "points": 27,
+      "played": 23
+    },
+    "woking-fc": {
+      "tier": 5,
+      "position": 11,
+      "points": 30,
+      "played": 22
+    },
+    "worthing-fc": {
+      "tier": 5,
+      "position": 6,
+      "points": 39,
+      "played": 23
+    },
+    "yeovil-town-fc": {
+      "tier": 5,
+      "position": 5,
+      "points": 39,
+      "played": 22
+    }
+  },
+  "covered": [
+    "2026-12-15|barnsley-fc|mk-dons-fc",
+    "2026-12-15|colchester-united-fc|port-vale-fc",
+    "2026-12-15|doncaster-rovers-fc|oxford-united-fc",
+    "2026-12-15|peterborough-united-fc|notts-county-fc",
+    "2026-12-17|crewe-alexandra-fc|salford-city-fc",
+    "2026-12-18|cambridge-united-fc|stevenage-fc",
+    "2026-12-18|fylde-afc|southend-united-fc",
+    "2026-12-19|accrington-stanley-fc|chesterfield-fc",
+    "2026-12-19|afc-wimbledon|oxford-united-fc",
+    "2026-12-19|altrincham-fc|boreham-wood-fc",
+    "2026-12-19|barnsley-fc|huddersfield-town-fc",
+    "2026-12-19|blackpool-fc|burton-albion-fc",
+    "2026-12-19|boston-united-fc|yeovil-town-fc",
+    "2026-12-19|bromley-fc|bradford-city-fc",
+    "2026-12-19|forest-green-rovers-fc|scunthorpe-united-fc",
+    "2026-12-19|gillingham-fc|cheltenham-town-fc",
+    "2026-12-19|grimsby-town-fc|barnet-fc",
+    "2026-12-19|hornchurch-fc|harrogate-town-afc",
+    "2026-12-19|leyton-orient-fc|notts-county-fc",
+    "2026-12-19|newport-county-fc|oldham-athletic-fc",
+    "2026-12-19|northampton-town-fc|exeter-city-fc",
+    "2026-12-19|plymouth-argyle-fc|mansfield-town-fc",
+    "2026-12-19|port-vale-fc|rotherham-united-fc",
+    "2026-12-19|reading-fc|leicester-city-fc",
+    "2026-12-19|rochdale-fc|bristol-rovers-fc",
+    "2026-12-19|sheffield-wednesday-fc|luton-town-fc",
+    "2026-12-19|stockport-county-fc|mk-dons-fc",
+    "2026-12-19|sutton-united-fc|kidderminster-harriers-fc",
+    "2026-12-19|swindon-town-fc|tranmere-rovers-fc",
+    "2026-12-19|tamworth-fc|hartlepool-united-fc",
+    "2026-12-19|walsall-fc|shrewsbury-town-fc",
+    "2026-12-19|wigan-athletic-fc|peterborough-united-fc",
+    "2026-12-19|woking-fc|eastleigh-fc",
+    "2026-12-19|worthing-fc|gateshead-fc",
+    "2026-12-19|wycombe-wanderers-fc|doncaster-rovers-fc",
+    "2026-12-19|york-city-fc|crawley-town-fc",
+    "2026-12-20|carlisle-united-fc|aldershot-town-fc",
+    "2026-12-20|colchester-united-fc|fleetwood-town-fc",
+    "2026-12-20|fc-halifax-town|solihull-moors-fc",
+    "2026-12-20|wealdstone-fc|barrow-afc"
+  ]
+}
