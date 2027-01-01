@@ -1,0 +1,1445 @@
+{
+  "edition": "preview",
+  "date": "2027-01-01",
+  "subject": "The week ahead \u2014 58 fixtures across 5 divisions from 01 January",
+  "claims": [
+    {
+      "fixture": {
+        "div": "E0",
+        "tier": 1,
+        "division_name": "Premier League",
+        "date": "2027-01-02",
+        "time": "15:00",
+        "home_name": "Brentford",
+        "away_name": "Crystal Palace",
+        "home_id": "brentford-fc",
+        "away_id": "crystal-palace-fc"
+      },
+      "speed": "long",
+      "score": 15.45,
+      "reasons": [
+        [
+          "above_level",
+          2
+        ],
+        [
+          "yo_yo"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "brentford-fc",
+          "name": "Brentford",
+          "tier": 1,
+          "position": 6,
+          "points": 29,
+          "played": 18,
+          "form": "WDLWD",
+          "streak_seasons_in_tier": 6,
+          "natural_level_gap": -2
+        },
+        "away": {
+          "club_id": "crystal-palace-fc",
+          "name": "Crystal Palace",
+          "tier": 1,
+          "position": 19,
+          "points": 13,
+          "played": 18,
+          "form": "LDDWD",
+          "streak_seasons_in_tier": 14,
+          "natural_level_gap": -1
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E0",
+        "tier": 1,
+        "division_name": "Premier League",
+        "date": "2027-01-02",
+        "time": "15:00",
+        "home_name": "Sunderland",
+        "away_name": "Hull",
+        "home_id": "sunderland-afc",
+        "away_id": "hull-city-fc"
+      },
+      "speed": "long",
+      "score": 14.59,
+      "reasons": [
+        [
+          "above_level",
+          1
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Hull City",
+          "Play-off Promoted"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "sunderland-afc",
+          "name": "Sunderland",
+          "tier": 1,
+          "position": 16,
+          "points": 17,
+          "played": 18,
+          "form": "LWDDW",
+          "streak_seasons_in_tier": 2,
+          "natural_level_gap": -1
+        },
+        "away": {
+          "club_id": "hull-city-fc",
+          "name": "Hull City",
+          "tier": 1,
+          "position": 11,
+          "points": 25,
+          "played": 18,
+          "form": "LDLWW",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": -1
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E0",
+        "tier": 1,
+        "division_name": "Premier League",
+        "date": "2027-01-02",
+        "time": "17:30",
+        "home_name": "Bournemouth",
+        "away_name": "Aston Villa",
+        "home_id": "bournemouth-fc",
+        "away_id": "aston-villa-fc"
+      },
+      "speed": "long",
+      "score": 14.34,
+      "reasons": [
+        [
+          "above_level",
+          2
+        ],
+        [
+          "neighbours"
+        ],
+        [
+          "yo_yo"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "bournemouth-fc",
+          "name": "Bournemouth",
+          "tier": 1,
+          "position": 10,
+          "points": 26,
+          "played": 18,
+          "form": "WLDLL",
+          "streak_seasons_in_tier": 5,
+          "natural_level_gap": -2
+        },
+        "away": {
+          "club_id": "aston-villa-fc",
+          "name": "Aston Villa",
+          "tier": 1,
+          "position": 8,
+          "points": 28,
+          "played": 18,
+          "form": "LWWWD",
+          "streak_seasons_in_tier": 8,
+          "natural_level_gap": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E1",
+        "tier": 2,
+        "division_name": "Championship",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "Wrexham",
+        "away_name": "Bolton",
+        "home_id": "wrexham-fc",
+        "away_id": "bolton-wanderers-fc"
+      },
+      "speed": "long",
+      "score": 13.52,
+      "reasons": [
+        [
+          "above_level",
+          2
+        ],
+        [
+          "neighbours"
+        ],
+        [
+          "moved",
+          "Bolton Wanderers",
+          "Play-off Promoted"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "wrexham-fc",
+          "name": "Wrexham",
+          "tier": 2,
+          "position": 11,
+          "points": 35,
+          "played": 24,
+          "form": "LWWLW",
+          "streak_seasons_in_tier": 2,
+          "natural_level_gap": -2
+        },
+        "away": {
+          "club_id": "bolton-wanderers-fc",
+          "name": "Bolton Wanderers",
+          "tier": 2,
+          "position": 13,
+          "points": 33,
+          "played": 24,
+          "form": "LWLWW",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E2",
+        "tier": 3,
+        "division_name": "League One",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "Bromley",
+        "away_name": "Stevenage",
+        "home_id": "bromley-fc",
+        "away_id": "stevenage-fc"
+      },
+      "speed": "long",
+      "score": 13.35,
+      "reasons": [
+        [
+          "above_level",
+          2
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Bromley",
+          "Champions"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "bromley-fc",
+          "name": "Bromley",
+          "tier": 3,
+          "position": 23,
+          "points": 18,
+          "played": 21,
+          "form": "WLLDD",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": -2
+        },
+        "away": {
+          "club_id": "stevenage-fc",
+          "name": "Stevenage",
+          "tier": 3,
+          "position": 18,
+          "points": 22,
+          "played": 20,
+          "form": "LLLDL",
+          "streak_seasons_in_tier": 4,
+          "natural_level_gap": -1
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E1",
+        "tier": 2,
+        "division_name": "Championship",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "Norwich",
+        "away_name": "Lincoln",
+        "home_id": "norwich-city-fc",
+        "away_id": "lincoln-city-fc"
+      },
+      "speed": "long",
+      "score": 12.5,
+      "reasons": [
+        [
+          "above_level",
+          2
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Lincoln City",
+          "Champions"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "norwich-city-fc",
+          "name": "Norwich City",
+          "tier": 2,
+          "position": 9,
+          "points": 36,
+          "played": 24,
+          "form": "WDWDD",
+          "streak_seasons_in_tier": 5,
+          "natural_level_gap": 0
+        },
+        "away": {
+          "club_id": "lincoln-city-fc",
+          "name": "Lincoln City",
+          "tier": 2,
+          "position": 20,
+          "points": 22,
+          "played": 24,
+          "form": "LDDDW",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": -2
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E3",
+        "tier": 4,
+        "division_name": "League Two",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "Port Vale",
+        "away_name": "Fleetwood Town",
+        "home_id": "port-vale-fc",
+        "away_id": "fleetwood-town-fc"
+      },
+      "speed": "medium",
+      "score": 12.44,
+      "reasons": [
+        [
+          "below_level",
+          1
+        ],
+        [
+          "neighbours"
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Port Vale",
+          "Relegated"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "port-vale-fc",
+          "name": "Port Vale",
+          "tier": 4,
+          "position": 7,
+          "points": 35,
+          "played": 22,
+          "form": "WDWLW",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": 1
+        },
+        "away": {
+          "club_id": "fleetwood-town-fc",
+          "name": "Fleetwood Town",
+          "tier": 4,
+          "position": 9,
+          "points": 32,
+          "played": 22,
+          "form": "DDWWW",
+          "streak_seasons_in_tier": 3,
+          "natural_level_gap": 1
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E2",
+        "tier": 3,
+        "division_name": "League One",
+        "date": "2027-01-02",
+        "time": "15:00",
+        "home_name": "Cambridge",
+        "away_name": "Mansfield",
+        "home_id": "cambridge-united-fc",
+        "away_id": "mansfield-town-fc"
+      },
+      "speed": "medium",
+      "score": 11.53,
+      "reasons": [
+        [
+          "above_level",
+          1
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Cambridge United",
+          "Promoted"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "cambridge-united-fc",
+          "name": "Cambridge United",
+          "tier": 3,
+          "position": 9,
+          "points": 33,
+          "played": 21,
+          "form": "WLWLW",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": -1
+        },
+        "away": {
+          "club_id": "mansfield-town-fc",
+          "name": "Mansfield Town",
+          "tier": 3,
+          "position": 19,
+          "points": 22,
+          "played": 21,
+          "form": "LLDDL",
+          "streak_seasons_in_tier": 3,
+          "natural_level_gap": -1
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E2",
+        "tier": 3,
+        "division_name": "League One",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "AFC Wimbledon",
+        "away_name": "Peterboro",
+        "home_id": "afc-wimbledon",
+        "away_id": "peterborough-united-fc"
+      },
+      "speed": "medium",
+      "score": 11.47,
+      "reasons": [
+        [
+          "above_level",
+          1
+        ],
+        [
+          "neighbours"
+        ],
+        [
+          "yo_yo"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "afc-wimbledon",
+          "name": "AFC Wimbledon",
+          "tier": 3,
+          "position": 21,
+          "points": 20,
+          "played": 21,
+          "form": "LLLLD",
+          "streak_seasons_in_tier": 2,
+          "natural_level_gap": -1
+        },
+        "away": {
+          "club_id": "peterborough-united-fc",
+          "name": "Peterborough United",
+          "tier": 3,
+          "position": 20,
+          "points": 22,
+          "played": 22,
+          "form": "WWDLD",
+          "streak_seasons_in_tier": 5,
+          "natural_level_gap": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E1",
+        "tier": 2,
+        "division_name": "Championship",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "West Brom",
+        "away_name": "Stoke",
+        "home_id": "west-bromwich-albion-fc",
+        "away_id": "stoke-city-fc"
+      },
+      "speed": "medium",
+      "score": 11.36,
+      "reasons": [
+        [
+          "below_level",
+          1
+        ],
+        [
+          "neighbours"
+        ],
+        [
+          "yo_yo"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "west-bromwich-albion-fc",
+          "name": "West Bromwich Albion",
+          "tier": 2,
+          "position": 4,
+          "points": 43,
+          "played": 24,
+          "form": "LDWLD",
+          "streak_seasons_in_tier": 6,
+          "natural_level_gap": 1
+        },
+        "away": {
+          "club_id": "stoke-city-fc",
+          "name": "Stoke City",
+          "tier": 2,
+          "position": 2,
+          "points": 45,
+          "played": 24,
+          "form": "WLDWL",
+          "streak_seasons_in_tier": 9,
+          "natural_level_gap": 0
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E0",
+        "tier": 1,
+        "division_name": "Premier League",
+        "date": "2027-01-02",
+        "time": "15:00",
+        "home_name": "Arsenal",
+        "away_name": "Ipswich",
+        "home_id": "arsenal-fc",
+        "away_id": "ipswich-town-fc"
+      },
+      "speed": "medium",
+      "score": 11.19,
+      "reasons": [
+        [
+          "above_level",
+          1
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Arsenal",
+          "Champions"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "arsenal-fc",
+          "name": "Arsenal",
+          "tier": 1,
+          "position": 1,
+          "points": 41,
+          "played": 18,
+          "form": "WDWWD",
+          "streak_seasons_in_tier": 69,
+          "natural_level_gap": 0
+        },
+        "away": {
+          "club_id": "ipswich-town-fc",
+          "name": "Ipswich Town",
+          "tier": 1,
+          "position": 20,
+          "points": 13,
+          "played": 18,
+          "form": "LDLLL",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": -1
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E2",
+        "tier": 3,
+        "division_name": "League One",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "Wycombe",
+        "away_name": "Leicester",
+        "home_id": "wycombe-wanderers-fc",
+        "away_id": "leicester-city-fc"
+      },
+      "speed": "medium",
+      "score": 10.58,
+      "reasons": [
+        [
+          "fallen_giant",
+          "Leicester City"
+        ],
+        [
+          "below_level",
+          2
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Leicester City",
+          "Relegated"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "wycombe-wanderers-fc",
+          "name": "Wycombe Wanderers",
+          "tier": 3,
+          "position": 14,
+          "points": 27,
+          "played": 21,
+          "form": "WLLWD",
+          "streak_seasons_in_tier": 6,
+          "natural_level_gap": 0
+        },
+        "away": {
+          "club_id": "leicester-city-fc",
+          "name": "Leicester City",
+          "tier": 3,
+          "position": 8,
+          "points": 33,
+          "played": 21,
+          "form": "DWLWL",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": 2
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E3",
+        "tier": 4,
+        "division_name": "League Two",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "Grimsby",
+        "away_name": "Tranmere",
+        "home_id": "grimsby-town-fc",
+        "away_id": "tranmere-rovers-fc"
+      },
+      "speed": "medium",
+      "score": 10.48,
+      "reasons": [
+        [
+          "below_level",
+          1
+        ],
+        [
+          "neighbours"
+        ],
+        [
+          "yo_yo"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "grimsby-town-fc",
+          "name": "Grimsby Town",
+          "tier": 4,
+          "position": 5,
+          "points": 35,
+          "played": 22,
+          "form": "WDDLW",
+          "streak_seasons_in_tier": 5,
+          "natural_level_gap": 1
+        },
+        "away": {
+          "club_id": "tranmere-rovers-fc",
+          "name": "Tranmere Rovers",
+          "tier": 4,
+          "position": 6,
+          "points": 35,
+          "played": 22,
+          "form": "LWDWW",
+          "streak_seasons_in_tier": 7,
+          "natural_level_gap": 1
+        }
+      }
+    },
+    {
+      "fixture": {
+        "div": "E2",
+        "tier": 3,
+        "division_name": "League One",
+        "date": "2027-01-01",
+        "time": "15:00",
+        "home_name": "Sheffield Weds",
+        "away_name": "Huddersfield",
+        "home_id": "sheffield-wednesday-fc",
+        "away_id": "huddersfield-town-fc"
+      },
+      "speed": "medium",
+      "score": 10.44,
+      "reasons": [
+        [
+          "fallen_giant",
+          "Sheffield Wednesday"
+        ],
+        [
+          "below_level",
+          1
+        ],
+        [
+          "yo_yo"
+        ],
+        [
+          "moved",
+          "Sheffield Wednesday",
+          "Relegated"
+        ]
+      ],
+      "snapshot": {
+        "home": {
+          "club_id": "sheffield-wednesday-fc",
+          "name": "Sheffield Wednesday",
+          "tier": 3,
+          "position": 10,
+          "points": 32,
+          "played": 22,
+          "form": "WDDLL",
+          "streak_seasons_in_tier": 1,
+          "natural_level_gap": 1
+        },
+        "away": {
+          "club_id": "huddersfield-town-fc",
+          "name": "Huddersfield Town",
+          "tier": 3,
+          "position": 2,
+          "points": 43,
+          "played": 21,
+          "form": "DDWWW",
+          "streak_seasons_in_tier": 3,
+          "natural_level_gap": 1
+        }
+      }
+    }
+  ],
+  "table": {
+    "arsenal-fc": {
+      "tier": 1,
+      "position": 1,
+      "points": 41,
+      "played": 18
+    },
+    "aston-villa-fc": {
+      "tier": 1,
+      "position": 8,
+      "points": 28,
+      "played": 18
+    },
+    "bournemouth-fc": {
+      "tier": 1,
+      "position": 10,
+      "points": 26,
+      "played": 18
+    },
+    "brentford-fc": {
+      "tier": 1,
+      "position": 6,
+      "points": 29,
+      "played": 18
+    },
+    "brighton-and-hove-albion-fc": {
+      "tier": 1,
+      "position": 3,
+      "points": 34,
+      "played": 18
+    },
+    "chelsea-fc": {
+      "tier": 1,
+      "position": 7,
+      "points": 29,
+      "played": 18
+    },
+    "coventry-city-fc": {
+      "tier": 1,
+      "position": 17,
+      "points": 16,
+      "played": 18
+    },
+    "crystal-palace-fc": {
+      "tier": 1,
+      "position": 19,
+      "points": 13,
+      "played": 18
+    },
+    "everton-fc": {
+      "tier": 1,
+      "position": 14,
+      "points": 19,
+      "played": 18
+    },
+    "fulham-fc": {
+      "tier": 1,
+      "position": 18,
+      "points": 13,
+      "played": 18
+    },
+    "hull-city-fc": {
+      "tier": 1,
+      "position": 11,
+      "points": 25,
+      "played": 18
+    },
+    "ipswich-town-fc": {
+      "tier": 1,
+      "position": 20,
+      "points": 13,
+      "played": 18
+    },
+    "leeds-united-fc": {
+      "tier": 1,
+      "position": 5,
+      "points": 30,
+      "played": 18
+    },
+    "liverpool-fc": {
+      "tier": 1,
+      "position": 4,
+      "points": 33,
+      "played": 18
+    },
+    "manchester-city-fc": {
+      "tier": 1,
+      "position": 2,
+      "points": 35,
+      "played": 18
+    },
+    "manchester-united-fc": {
+      "tier": 1,
+      "position": 15,
+      "points": 17,
+      "played": 18
+    },
+    "newcastle-united-fc": {
+      "tier": 1,
+      "position": 9,
+      "points": 26,
+      "played": 18
+    },
+    "nottingham-forest-fc": {
+      "tier": 1,
+      "position": 13,
+      "points": 19,
+      "played": 18
+    },
+    "sunderland-afc": {
+      "tier": 1,
+      "position": 16,
+      "points": 17,
+      "played": 18
+    },
+    "tottenham-hotspur-fc": {
+      "tier": 1,
+      "position": 12,
+      "points": 24,
+      "played": 18
+    },
+    "birmingham-city-fc": {
+      "tier": 2,
+      "position": 5,
+      "points": 39,
+      "played": 24
+    },
+    "blackburn-rovers-fc": {
+      "tier": 2,
+      "position": 14,
+      "points": 32,
+      "played": 24
+    },
+    "bolton-wanderers-fc": {
+      "tier": 2,
+      "position": 13,
+      "points": 33,
+      "played": 24
+    },
+    "bristol-city-fc": {
+      "tier": 2,
+      "position": 23,
+      "points": 20,
+      "played": 24
+    },
+    "burnley-fc": {
+      "tier": 2,
+      "position": 22,
+      "points": 20,
+      "played": 24
+    },
+    "cardiff-city-fc": {
+      "tier": 2,
+      "position": 15,
+      "points": 31,
+      "played": 24
+    },
+    "charlton-athletic-fc": {
+      "tier": 2,
+      "position": 18,
+      "points": 28,
+      "played": 24
+    },
+    "derby-county-fc": {
+      "tier": 2,
+      "position": 21,
+      "points": 21,
+      "played": 24
+    },
+    "lincoln-city-fc": {
+      "tier": 2,
+      "position": 20,
+      "points": 22,
+      "played": 24
+    },
+    "middlesbrough-fc": {
+      "tier": 2,
+      "position": 1,
+      "points": 48,
+      "played": 24
+    },
+    "millwall-fc": {
+      "tier": 2,
+      "position": 16,
+      "points": 30,
+      "played": 24
+    },
+    "norwich-city-fc": {
+      "tier": 2,
+      "position": 9,
+      "points": 36,
+      "played": 24
+    },
+    "portsmouth-fc": {
+      "tier": 2,
+      "position": 17,
+      "points": 30,
+      "played": 24
+    },
+    "preston-north-end-fc": {
+      "tier": 2,
+      "position": 24,
+      "points": 19,
+      "played": 24
+    },
+    "queens-park-rangers-fc": {
+      "tier": 2,
+      "position": 12,
+      "points": 34,
+      "played": 24
+    },
+    "sheffield-united-fc": {
+      "tier": 2,
+      "position": 10,
+      "points": 36,
+      "played": 24
+    },
+    "southampton-fc": {
+      "tier": 2,
+      "position": 6,
+      "points": 39,
+      "played": 24
+    },
+    "stoke-city-fc": {
+      "tier": 2,
+      "position": 2,
+      "points": 45,
+      "played": 24
+    },
+    "swansea-city-fc": {
+      "tier": 2,
+      "position": 8,
+      "points": 37,
+      "played": 24
+    },
+    "watford-fc": {
+      "tier": 2,
+      "position": 19,
+      "points": 22,
+      "played": 24
+    },
+    "west-bromwich-albion-fc": {
+      "tier": 2,
+      "position": 4,
+      "points": 43,
+      "played": 24
+    },
+    "west-ham-united-fc": {
+      "tier": 2,
+      "position": 7,
+      "points": 38,
+      "played": 24
+    },
+    "wolverhampton-wanderers-fc": {
+      "tier": 2,
+      "position": 3,
+      "points": 44,
+      "played": 24
+    },
+    "wrexham-fc": {
+      "tier": 2,
+      "position": 11,
+      "points": 35,
+      "played": 24
+    },
+    "afc-wimbledon": {
+      "tier": 3,
+      "position": 21,
+      "points": 20,
+      "played": 21
+    },
+    "barnsley-fc": {
+      "tier": 3,
+      "position": 22,
+      "points": 18,
+      "played": 22
+    },
+    "blackpool-fc": {
+      "tier": 3,
+      "position": 24,
+      "points": 15,
+      "played": 21
+    },
+    "bradford-city-fc": {
+      "tier": 3,
+      "position": 5,
+      "points": 37,
+      "played": 21
+    },
+    "bromley-fc": {
+      "tier": 3,
+      "position": 23,
+      "points": 18,
+      "played": 21
+    },
+    "burton-albion-fc": {
+      "tier": 3,
+      "position": 16,
+      "points": 25,
+      "played": 22
+    },
+    "cambridge-united-fc": {
+      "tier": 3,
+      "position": 9,
+      "points": 33,
+      "played": 21
+    },
+    "doncaster-rovers-fc": {
+      "tier": 3,
+      "position": 15,
+      "points": 26,
+      "played": 21
+    },
+    "huddersfield-town-fc": {
+      "tier": 3,
+      "position": 2,
+      "points": 43,
+      "played": 21
+    },
+    "leicester-city-fc": {
+      "tier": 3,
+      "position": 8,
+      "points": 33,
+      "played": 21
+    },
+    "leyton-orient-fc": {
+      "tier": 3,
+      "position": 13,
+      "points": 28,
+      "played": 21
+    },
+    "luton-town-fc": {
+      "tier": 3,
+      "position": 4,
+      "points": 38,
+      "played": 21
+    },
+    "mansfield-town-fc": {
+      "tier": 3,
+      "position": 19,
+      "points": 22,
+      "played": 21
+    },
+    "mk-dons-fc": {
+      "tier": 3,
+      "position": 7,
+      "points": 34,
+      "played": 22
+    },
+    "notts-county-fc": {
+      "tier": 3,
+      "position": 11,
+      "points": 29,
+      "played": 20
+    },
+    "oxford-united-fc": {
+      "tier": 3,
+      "position": 3,
+      "points": 40,
+      "played": 22
+    },
+    "peterborough-united-fc": {
+      "tier": 3,
+      "position": 20,
+      "points": 22,
+      "played": 22
+    },
+    "plymouth-argyle-fc": {
+      "tier": 3,
+      "position": 12,
+      "points": 29,
+      "played": 22
+    },
+    "reading-fc": {
+      "tier": 3,
+      "position": 6,
+      "points": 34,
+      "played": 22
+    },
+    "sheffield-wednesday-fc": {
+      "tier": 3,
+      "position": 10,
+      "points": 32,
+      "played": 22
+    },
+    "stevenage-fc": {
+      "tier": 3,
+      "position": 18,
+      "points": 22,
+      "played": 20
+    },
+    "stockport-county-fc": {
+      "tier": 3,
+      "position": 1,
+      "points": 43,
+      "played": 22
+    },
+    "wigan-athletic-fc": {
+      "tier": 3,
+      "position": 17,
+      "points": 24,
+      "played": 22
+    },
+    "wycombe-wanderers-fc": {
+      "tier": 3,
+      "position": 14,
+      "points": 27,
+      "played": 21
+    },
+    "accrington-stanley-fc": {
+      "tier": 4,
+      "position": 14,
+      "points": 28,
+      "played": 22
+    },
+    "barnet-fc": {
+      "tier": 4,
+      "position": 1,
+      "points": 40,
+      "played": 21
+    },
+    "bristol-rovers-fc": {
+      "tier": 4,
+      "position": 22,
+      "points": 20,
+      "played": 22
+    },
+    "cheltenham-town-fc": {
+      "tier": 4,
+      "position": 15,
+      "points": 28,
+      "played": 22
+    },
+    "chesterfield-fc": {
+      "tier": 4,
+      "position": 3,
+      "points": 37,
+      "played": 22
+    },
+    "colchester-united-fc": {
+      "tier": 4,
+      "position": 19,
+      "points": 24,
+      "played": 22
+    },
+    "crawley-town-fc": {
+      "tier": 4,
+      "position": 23,
+      "points": 19,
+      "played": 21
+    },
+    "crewe-alexandra-fc": {
+      "tier": 4,
+      "position": 10,
+      "points": 32,
+      "played": 22
+    },
+    "exeter-city-fc": {
+      "tier": 4,
+      "position": 12,
+      "points": 31,
+      "played": 22
+    },
+    "fleetwood-town-fc": {
+      "tier": 4,
+      "position": 9,
+      "points": 32,
+      "played": 22
+    },
+    "gillingham-fc": {
+      "tier": 4,
+      "position": 8,
+      "points": 34,
+      "played": 22
+    },
+    "grimsby-town-fc": {
+      "tier": 4,
+      "position": 5,
+      "points": 35,
+      "played": 22
+    },
+    "newport-county-fc": {
+      "tier": 4,
+      "position": 13,
+      "points": 29,
+      "played": 22
+    },
+    "northampton-town-fc": {
+      "tier": 4,
+      "position": 20,
+      "points": 23,
+      "played": 22
+    },
+    "oldham-athletic-fc": {
+      "tier": 4,
+      "position": 18,
+      "points": 24,
+      "played": 22
+    },
+    "port-vale-fc": {
+      "tier": 4,
+      "position": 7,
+      "points": 35,
+      "played": 22
+    },
+    "rochdale-fc": {
+      "tier": 4,
+      "position": 16,
+      "points": 28,
+      "played": 22
+    },
+    "rotherham-united-fc": {
+      "tier": 4,
+      "position": 24,
+      "points": 17,
+      "played": 21
+    },
+    "salford-city-fc": {
+      "tier": 4,
+      "position": 2,
+      "points": 39,
+      "played": 22
+    },
+    "shrewsbury-town-fc": {
+      "tier": 4,
+      "position": 17,
+      "points": 25,
+      "played": 22
+    },
+    "swindon-town-fc": {
+      "tier": 4,
+      "position": 21,
+      "points": 23,
+      "played": 22
+    },
+    "tranmere-rovers-fc": {
+      "tier": 4,
+      "position": 6,
+      "points": 35,
+      "played": 22
+    },
+    "walsall-fc": {
+      "tier": 4,
+      "position": 4,
+      "points": 36,
+      "played": 21
+    },
+    "york-city-fc": {
+      "tier": 4,
+      "position": 11,
+      "points": 31,
+      "played": 22
+    },
+    "aldershot-town-fc": {
+      "tier": 5,
+      "position": 16,
+      "points": 30,
+      "played": 25
+    },
+    "altrincham-fc": {
+      "tier": 5,
+      "position": 8,
+      "points": 40,
+      "played": 25
+    },
+    "barrow-afc": {
+      "tier": 5,
+      "position": 9,
+      "points": 39,
+      "played": 22
+    },
+    "boreham-wood-fc": {
+      "tier": 5,
+      "position": 1,
+      "points": 59,
+      "played": 24
+    },
+    "boston-united-fc": {
+      "tier": 5,
+      "position": 23,
+      "points": 18,
+      "played": 25
+    },
+    "carlisle-united-fc": {
+      "tier": 5,
+      "position": 3,
+      "points": 44,
+      "played": 24
+    },
+    "eastleigh-fc": {
+      "tier": 5,
+      "position": 15,
+      "points": 32,
+      "played": 25
+    },
+    "forest-green-rovers-fc": {
+      "tier": 5,
+      "position": 12,
+      "points": 33,
+      "played": 22
+    },
+    "fylde-afc": {
+      "tier": 5,
+      "position": 7,
+      "points": 42,
+      "played": 23
+    },
+    "gateshead-fc": {
+      "tier": 5,
+      "position": 24,
+      "points": 11,
+      "played": 24
+    },
+    "fc-halifax-town": {
+      "tier": 5,
+      "position": 10,
+      "points": 38,
+      "played": 24
+    },
+    "harrogate-town-afc": {
+      "tier": 5,
+      "position": 4,
+      "points": 43,
+      "played": 24
+    },
+    "hartlepool-united-fc": {
+      "tier": 5,
+      "position": 13,
+      "points": 33,
+      "played": 25
+    },
+    "hornchurch-fc": {
+      "tier": 5,
+      "position": 19,
+      "points": 29,
+      "played": 25
+    },
+    "kidderminster-harriers-fc": {
+      "tier": 5,
+      "position": 14,
+      "points": 32,
+      "played": 24
+    },
+    "scunthorpe-united-fc": {
+      "tier": 5,
+      "position": 22,
+      "points": 18,
+      "played": 23
+    },
+    "solihull-moors-fc": {
+      "tier": 5,
+      "position": 20,
+      "points": 28,
+      "played": 25
+    },
+    "southend-united-fc": {
+      "tier": 5,
+      "position": 2,
+      "points": 48,
+      "played": 25
+    },
+    "sutton-united-fc": {
+      "tier": 5,
+      "position": 18,
+      "points": 29,
+      "played": 24
+    },
+    "tamworth-fc": {
+      "tier": 5,
+      "position": 21,
+      "points": 22,
+      "played": 24
+    },
+    "wealdstone-fc": {
+      "tier": 5,
+      "position": 17,
+      "points": 29,
+      "played": 25
+    },
+    "woking-fc": {
+      "tier": 5,
+      "position": 11,
+      "points": 36,
+      "played": 24
+    },
+    "worthing-fc": {
+      "tier": 5,
+      "position": 6,
+      "points": 42,
+      "played": 25
+    },
+    "yeovil-town-fc": {
+      "tier": 5,
+      "position": 5,
+      "points": 42,
+      "played": 24
+    }
+  }
+}
